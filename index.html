@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kotoba Line</title>
+<meta name="description" content="Learn Japanese with spoken scenes, flashcards and picture labelling.">
+<meta name="theme-color" content="#0a7f9f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="band"></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="badge"><div>KL<b>00</b></div></div>
+      <div><h1>Kotoba Line</h1><small>ことば線 · Japanese, one stop at a time</small></div>
+    </div>
+    <div class="status" id="micStatus"><span class="dot"></span><span>Checking microphone…</span></div>
+  </header>
+  <nav class="route" aria-label="Sections">
+    <a href="#scenes" data-v="scenes"><i></i><span>Scenes</span><em>ばめん</em></a>
+    <a href="#cards" data-v="cards"><i></i><span>Cards</span><em>カード</em></a>
+    <a href="#label" data-v="label"><i></i><span>Label</span><em>なまえ</em></a>
+    <a href="#grammar" data-v="grammar"><i></i><span>Grammar</span><em>ぶんぽう</em></a>
+    <a href="#words" data-v="words"><i></i><span>Words</span><em>ことば</em></a>
+  </nav>
+  <main id="view"></main>
+  <footer><span id="syncStatus">Progress is saved in this browser.</span><span>Audio uses your device's Japanese voice.</span></footer>
+</div>
+<script src="js/grammar-data.js"></script>
+<script src="js/grammar.js"></script>
+<script src="js/app.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>
