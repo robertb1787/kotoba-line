@@ -1,1 +1,6 @@
 .claude/
+tools/vocab/cache*.json
+tools/vocab/report.json
+tools/vocab/lists.json
+tools/vocab/tanos/
+tools/vocab/__pycache__/

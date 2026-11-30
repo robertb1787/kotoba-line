@@ -56,6 +56,114 @@ const WORDS = [
  {id:'w54',kana:'そとに でて、にっこうを あびる。',kanji:'外に出て、日光をあびる。',en:'I go outside and soak up the sun.'},
  {id:'w55',kana:'なつやすみは とおかかん ある。',kanji:'夏休みは十日間ある。',en:'Summer vacation is ten days long.'},
  {id:'w56',kana:'あしたは あめが ふりそうだ。',kanji:'明日は雨が降りそうだ。',en:'It looks like it will rain tomorrow.'},
+ {id:'w57',kana:'いえ',kanji:'家',en:'house, home',ex:'いえに かえります。',exEn:'I\'m going home.'},
+ {id:'w58',kana:'すごす',kanji:'過ごす',en:'spend (time)',ex:'しゅうまつは かぞくと すごす。',exEn:'I spend weekends with my family.'},
+ {id:'w59',kana:'どうめい',kanji:'同盟',en:'alliance',ex:'ふたつの くにが どうめいを むすんだ。',exEn:'The two countries formed an alliance.'},
+ {id:'w60',kana:'むすばれる',kanji:'結ばれる',en:'be tied; be formed (a pact); be joined',ex:'ふたりは けっこんで むすばれた。',exEn:'The two were joined in marriage.'},
+ {id:'w61',kana:'そと',kanji:'外',en:'outside',ex:'そとは さむいです。',exEn:'It\'s cold outside.'},
+ {id:'w62',kana:'でて',kanji:'出て',en:'go out, leave (and…)',ex:'へやを でて ください。',exEn:'Please leave the room.'},
+ {id:'w63',kana:'あびる',kanji:'浴びる',en:'bathe in; take (a shower); soak up (the sun)',ex:'あさ シャワーを あびる。',exEn:'I take a shower in the morning.'},
+ {id:'w64',kana:'なつやすみ',kanji:'夏休み',en:'summer vacation',ex:'なつやすみに うみへ いきます。',exEn:'I\'m going to the sea for summer vacation.'},
+ {id:'w65',kana:'ある',kanji:'',en:'there is (things); have',ex:'つくえの うえに ほんが あります。',exEn:'There\'s a book on the desk.'},
+ {id:'w66',kana:'あめ',kanji:'雨',en:'rain',ex:'きょうは あめです。',exEn:'It\'s rainy today.'},
+ {id:'w67',kana:'ふりそう',kanji:'降りそう',en:'looks like it will fall (rain, snow)',ex:'ゆきが ふりそうです。',exEn:'It looks like it will snow.'},
+ {id:'w68',kana:'げつようび',kanji:'月曜日',en:'Monday',ex:'月曜日にプールで泳ぐ。',exKana:'げつようびに プールで およぐ。',exEn:'I swim in the pool on Monday.'},
+ {id:'w69',kana:'いちがつ',kanji:'一月',en:'January',ex:'一月の天気をよそくする。',exKana:'いちがつの てんきを よそくする。',exEn:'I forecast the weather for January.'},
+ {id:'w70',kana:'ひとつき',kanji:'一月',en:'one month',ex:'一月先の予定を決める。',exKana:'ひとつきさきの よていを きめる。',exEn:'I set my plans a month ahead.'},
+ {id:'w71',kana:'こんげつ',kanji:'今月',en:'this month',ex:'今月の売上を計算する。',exKana:'こんげつの うりあげを けいさんする。',exEn:'I calculate this month\'s sales.'},
+ {id:'w72',kana:'つきみ',kanji:'月見',en:'moon viewing',ex:'庭で月見をする。',exKana:'にわで つきみを する。',exEn:'We enjoy viewing the moon in the garden.'},
+ {id:'w73',kana:'しょうがつ',kanji:'正月',en:'New Year (holidays)',ex:'正月は家族で過ごす。',exKana:'しょうがつは かぞくで すごす。',exEn:'I spend New Year with my family.'},
+ {id:'w74',kana:'げつようびに プールで およぐ。',kanji:'月曜日にプールで泳ぐ。',en:'I swim in the pool on Monday.'},
+ {id:'w75',kana:'いちがつの てんきを よそくする。',kanji:'一月の天気をよそくする。',en:'I forecast the weather for January.'},
+ {id:'w76',kana:'ひとつきさきの よていを きめる。',kanji:'一月先の予定を決める。',en:'I set my plans a month ahead.'},
+ {id:'w77',kana:'こんげつの うりあげを けいさんする。',kanji:'今月の売上を計算する。',en:'I calculate this month\'s sales.'},
+ {id:'w78',kana:'にわで つきみを する。',kanji:'庭で月見をする。',en:'We enjoy viewing the moon in the garden.'},
+ {id:'w79',kana:'しょうがつは かぞくで すごす。',kanji:'正月は家族で過ごす。',en:'I spend New Year with my family.'},
+ {id:'w80',kana:'プール',kanji:'',en:'swimming pool',ex:'なつは プールに いきます。',exEn:'I go to the pool in summer.'},
+ {id:'w81',kana:'およぐ',kanji:'泳ぐ',en:'swim',ex:'うみで およぐのが すきです。',exEn:'I like swimming in the sea.'},
+ {id:'w82',kana:'てんき',kanji:'天気',en:'weather',ex:'きょうは いい てんきですね。',exEn:'Nice weather today, isn\'t it?'},
+ {id:'w83',kana:'よそくする',kanji:'予測する',en:'predict, forecast',ex:'けっかを よそくするのは むずかしい。',exEn:'It\'s hard to predict the result.'},
+ {id:'w84',kana:'さき',kanji:'先',en:'ahead; future; first',ex:'さきに いって ください。',exEn:'Please go ahead.'},
+ {id:'w85',kana:'よてい',kanji:'予定',en:'plan, schedule',ex:'あしたの よていは なんですか。',exEn:'What are your plans for tomorrow?'},
+ {id:'w86',kana:'きめる',kanji:'決める',en:'decide, set',ex:'りょこうの ひを きめる。',exEn:'I set the date for the trip.'},
+ {id:'w87',kana:'うりあげ',kanji:'売上',en:'sales (amount)',ex:'こんしゅうは うりあげが いいです。',exEn:'Sales are good this week.'},
+ {id:'w88',kana:'けいさんする',kanji:'計算する',en:'calculate',ex:'でんたくで けいさんする。',exEn:'I calculate it with a calculator.'},
+ {id:'w89',kana:'にわ',kanji:'庭',en:'garden, yard',ex:'にわに はなが さいて います。',exEn:'Flowers are blooming in the garden.'},
+ {id:'w90',kana:'かぞく',kanji:'家族',en:'family',ex:'かぞくは よにんです。',exEn:'There are four people in my family.'},
+ {id:'w91',kana:'もくようび',kanji:'木曜日',en:'Thursday',ex:'もくようびに あいましょう。',exEn:'Let\'s meet on Thursday.'},
+ {id:'w92',kana:'にちようび',kanji:'日曜日',en:'Sunday',ex:'にちようびは やすみです。',exEn:'Sunday is my day off.'},
+ {id:'w93',kana:'かようび',kanji:'火曜日',en:'Tuesday',ex:'かようびに びょういんへ いきます。',exEn:'I\'m going to the hospital on Tuesday.'},
+ {id:'w94',kana:'すいようび',kanji:'水曜日',en:'Wednesday',ex:'すいようびは いそがしいです。',exEn:'I\'m busy on Wednesday.'},
+ {id:'w95',kana:'きんようび',kanji:'金曜日',en:'Friday',ex:'きんようびの よる、のみに いきましょう。',exEn:'Let\'s go for a drink on Friday night.'},
+ {id:'w96',kana:'どようび',kanji:'土曜日',en:'Saturday',ex:'どようびに かいものを します。',exEn:'I go shopping on Saturday.'},
+ {id:'w97',kana:'パーティー',kanji:'',en:'party',ex:'どようびの パーティーに いきます。',exEn:'I\'m going to the party on Saturday.'},
+ {id:'w98',kana:'おんな',kanji:'女',en:'woman; female',ex:'あの おんなの ひとは だれですか。',exEn:'Who is that woman?'},
+ {id:'w99',kana:'おとこ',kanji:'男',en:'man; male',ex:'おとこの こが ふたり います。',exEn:'There are two boys.'},
+ {id:'w100',kana:'いくつ',kanji:'',en:'how many; how old',ex:'りんごは いくつ ありますか。',exEn:'How many apples are there?'},
+ {id:'w101',kana:'おいくつですか',kanji:'',en:'How old are you? (polite)',ex:'しつれいですが、おいくつですか。',exEn:'Excuse me for asking, but how old are you?'},
+ {id:'w102',kana:'つめたい',kanji:'冷たい',en:'cold (to the touch); cold (person)',ex:'この みずは つめたいです。',exEn:'This water is cold.'},
+ {id:'w103',kana:'さむい',kanji:'寒い',en:'cold (weather, air)',ex:'きょうは さむいです。',exEn:'It\'s cold today.'},
+ {id:'w104',kana:'あつい',kanji:'暑い・熱い',en:'hot (weather: 暑い; to the touch: 熱い)',ex:'なつは あついです。',exEn:'Summer is hot.'},
+ {id:'w105',kana:'あたたかい',kanji:'暖かい・温かい',en:'warm (weather: 暖かい; things: 温かい)',ex:'はるは あたたかいです。',exEn:'Spring is warm.'},
+ {id:'w106',kana:'すずしい',kanji:'涼しい',en:'cool, pleasantly cool (weather, air)',ex:'あきは すずしいです。',exEn:'Autumn is cool.'},
+ {id:'w107',kana:'はる',kanji:'春',en:'spring',ex:'はるに さくらが さきます。',exEn:'Cherry blossoms bloom in spring.'},
+ {id:'w108',kana:'なつ',kanji:'夏',en:'summer',ex:'なつは うみに いきます。',exEn:'I go to the sea in summer.'},
+ {id:'w109',kana:'あき',kanji:'秋',en:'autumn, fall',ex:'あきは たべものが おいしいです。',exEn:'Food tastes great in autumn.'},
+ {id:'w110',kana:'ふゆ',kanji:'冬',en:'winter',ex:'ふゆは ゆきが ふります。',exEn:'It snows in winter.'},
+ {id:'w111',kana:'うえ',kanji:'上',en:'up, above, on top',ex:'つくえの うえに ねこが います。',exEn:'There\'s a cat on the desk.'},
+ {id:'w112',kana:'した',kanji:'下',en:'down, below, under',ex:'つくえの したに いぬが います。',exEn:'There\'s a dog under the desk.'},
+ {id:'w113',kana:'わたしたち',kanji:'私たち',en:'we, us',ex:'わたしたちは ともだちです。',exEn:'We are friends.'},
+ {id:'w114',kana:'おして',kanji:'押して',en:'push, press (and…)',ex:'この ボタンを おして ください。',exEn:'Please press this button.'},
+ {id:'w115',kana:'あげて',kanji:'上げて',en:'raise, lift (and…); give',ex:'てを あげて ください。',exEn:'Please raise your hand.',wrote:'おげて',guess:true},
+ {id:'w116',kana:'だして',kanji:'出して',en:'take out; hand in (and…)',ex:'しゅくだいを だして ください。',exEn:'Please hand in your homework.'},
+ {id:'w117',kana:'さして',kanji:'差して',en:'hold up (an umbrella) — さす',ex:'あめなので かさを さして います。',exEn:'It\'s raining, so I have my umbrella up.'},
+ {id:'w118',kana:'これから',kanji:'',en:'from now (on)',ex:'これから よろしく おねがいします。',exEn:'I look forward to working with you from now on.'},
+ {id:'w119',kana:'では、また',kanji:'',en:'Well then, see you.',ex:'では、また あした。',exEn:'Well then, see you tomorrow.'},
+ {id:'w120',kana:'よろしくおねがいします',kanji:'よろしくお願いします',en:'Nice to meet you; I\'m counting on you',ex:'はじめまして。たなかです。よろしく おねがいします。',exEn:'Nice to meet you. I\'m Tanaka.'},
+ {id:'w121',kana:'どういたしまして',kanji:'',en:'You\'re welcome.',ex:'ありがとう。 ― どういたしまして。',exEn:'Thank you. — You\'re welcome.'},
+ {id:'w122',kana:'おととし',kanji:'一昨年',en:'the year before last',ex:'おととし にほんに きました。',exEn:'I came to Japan the year before last.'},
+ {id:'w123',kana:'かぶって',kanji:'被って',en:'wear on the head (hat, cap) — かぶる',ex:'ぼうしを かぶって います。',exEn:'I\'m wearing a hat.'},
+ {id:'w124',kana:'はいて',kanji:'履いて・穿いて',en:'wear on legs/feet (shoes, socks, pants, skirt) — はく',ex:'くつを はいて ください。',exEn:'Please put on your shoes.'},
+ {id:'w125',kana:'かけて',kanji:'掛けて',en:'wear (glasses); hang; make (a call) — かける',ex:'めがねを かけて います。',exEn:'I\'m wearing glasses.'},
+ {id:'w126',kana:'つけて',kanji:'着けて',en:'put on (ring, necklace, earrings); turn on — つける',ex:'ゆびわを つけて います。',exEn:'I\'m wearing a ring.'},
+ {id:'w127',kana:'ぐらい',kanji:'',en:'about, around (amount, time)',ex:'えきまで じゅっぷん ぐらい です。',exEn:'It\'s about ten minutes to the station.'},
+ {id:'w128',kana:'すぎ',kanji:'過ぎ',en:'past, after (time); too much',ex:'いま、さんじ すぎです。',exEn:'It\'s just past three now.'},
+ {id:'w129',kana:'ちょうど',kanji:'',en:'exactly, just',ex:'いま、ちょうど ごじです。',exEn:'It\'s exactly five o\'clock.'},
+ {id:'w130',kana:'じょうぶ',kanji:'丈夫',en:'sturdy, strong; healthy',ex:'この かばんは じょうぶです。',exEn:'This bag is sturdy.'},
+ {id:'w131',kana:'ひろい',kanji:'広い',en:'wide, spacious',ex:'この へやは ひろいです。',exEn:'This room is spacious.',wrote:'ひるい',guess:true},
+ {id:'w132',kana:'つよい',kanji:'強い',en:'strong',ex:'きょうは かぜが つよいです。',exEn:'The wind is strong today.'},
+ {id:'w133',kana:'みじかい',kanji:'短い',en:'short (length, time)',ex:'かみが みじかいです。',exEn:'My hair is short.'},
+ {id:'w134',kana:'おわりません',kanji:'終わりません',en:'won\'t finish; isn\'t over',ex:'しごとが なかなか おわりません。',exEn:'The work just won\'t finish.'},
+ {id:'w135',kana:'なりましたが',kanji:'',en:'became…, but',ex:'さむく なりましたが、げんきです。',exEn:'It\'s gotten cold, but I\'m fine.',note:'が here means "but".'},
+ {id:'w136',kana:'すわって',kanji:'座って',en:'sit down (and…)',ex:'どうぞ、すわって ください。',exEn:'Please, have a seat.'},
+ {id:'w137',kana:'けさは',kanji:'今朝は',en:'this morning (as the topic)',ex:'けさは なにを たべましたか。',exEn:'What did you eat this morning?'},
+ {id:'w138',kana:'かぜ',kanji:'風・風邪',en:'wind (風); a cold (風邪)',ex:'かぜを ひきました。',exEn:'I caught a cold.'},
+ {id:'w139',kana:'そっち',kanji:'',en:'that way, over there by you (casual)',ex:'そっちは どうですか。',exEn:'How are things over there?'},
+ {id:'w140',kana:'そちら',kanji:'',en:'that way; your side (polite)',ex:'そちらに すわって ください。',exEn:'Please sit over there.'},
+ {id:'w141',kana:'それでは ごゆっくり',kanji:'それではごゆっくり',en:'Well then, please take your time / enjoy',ex:'それでは、ごゆっくり どうぞ。',exEn:'Well then, please enjoy yourself.',wrote:'それではくつり',guess:true},
+ {id:'w142',kana:'それから',kanji:'',en:'and then, after that',ex:'ごはんを たべて、それから ねます。',exEn:'I eat, and then I go to bed.'},
+ {id:'w143',kana:'いいました',kanji:'言いました',en:'said',ex:'せんせいは あした テストが あると いいました。',exEn:'The teacher said there\'s a test tomorrow.'},
+ {id:'w144',kana:'きて',kanji:'着て',en:'wear on the body (shirt, coat, dress) — きる',ex:'あかい シャツを きて います。',exEn:'I\'m wearing a red shirt.'},
+ {id:'w145',kana:'して',kanji:'',en:'wear (tie, watch, scarf, mask) — する',ex:'ネクタイを して います。',exEn:'I\'m wearing a tie.'},
+ {id:'w146',kana:'ぬいで',kanji:'脱いで',en:'take off (clothes, shoes) — ぬぐ',ex:'ここで くつを ぬいで ください。',exEn:'Please take off your shoes here.'},
+ {id:'w147',kana:'ひいて',kanji:'弾いて',en:'play (piano, guitar, violin) — ひく',ex:'ピアノを ひいて います。',exEn:'I\'m playing the piano.'},
+ {id:'w148',kana:'ふいて',kanji:'吹いて',en:'play (flute, trumpet, harmonica) — ふく',ex:'フルートを ふいて います。',exEn:'I\'m playing the flute.'},
+ {id:'w149',kana:'たたいて',kanji:'叩いて',en:'play (drums); hit, tap — たたく',ex:'ドラムを たたいて います。',exEn:'I\'m playing the drums.'},
+ {id:'w150',kana:'どっち',kanji:'',en:'which one, which way (casual)',ex:'どっちが いいですか。',exEn:'Which one is better?'},
+ {id:'w151',kana:'こちら',kanji:'',en:'this way; this person (polite)',ex:'こちらへ どうぞ。',exEn:'This way, please.'},
+ {id:'w152',kana:'あちら',kanji:'',en:'that way, over there (polite)',ex:'でぐちは あちらです。',exEn:'The exit is over there.'},
+];
+
+// Sets to learn together: the word changes with the thing it goes with.
+const GROUPS = [
+ {key:'wear',kana:'きる・はく',en:'Wearing clothes',ids:['w144','w124','w123','w125','w126','w145','w117','w146']},
+ {key:'play',kana:'ひく・ふく',en:'Playing instruments',ids:['w147','w148','w149']},
+ {key:'dir',kana:'こっち・そっち',en:'This / that / which way',ids:['w22','w139','w09','w150','w151','w140','w152','w08']},
+ {key:'temp',kana:'あつい・さむい',en:'Hot & cold',ids:['w104','w103','w105','w106','w102']},
+ {key:'week',kana:'ようび',en:'Days of the week',ids:['w68','w93','w94','w91','w95','w96','w92']},
+ {key:'season',kana:'きせつ',en:'Seasons',ids:['w107','w108','w109','w110']},
+ {key:'time',kana:'いつ',en:'Time words',ids:['w122','w137','w118','w129','w127','w128','w40','w71']},
+ {key:'greet',kana:'あいさつ',en:'Greetings',ids:['w120','w121','w119','w141']},
 ];
 
 // line: [who, kanji text, kana text, English, alt answers?]
@@ -407,9 +515,10 @@ const gradeOf=s=>s>=.85?{t:'Perfect',j:'かんぺき',c:'ok'}:s>=.6?{t:'Good',j:
 
 // ===================== state =====================
 const LS_KEY='kotoba-line-v1';
-const defaultState=()=>({srs:{},edits:{},custom:[],hidden:[],scen:{},label:{},gram:{done:{},drill:{right:0,total:0}},settings:{kanji:true,romaji:true,challenge:false,dir:'jp',deck:'mine',newPer:10},updatedAt:0});
+const defaultState=()=>({srs:{},edits:{},custom:[],hidden:[],scen:{},label:{},gram:{done:{},drill:{right:0,total:0}},settings:{kanji:true,romaji:true,challenge:false,dir:'jp',deck:'my-all',mode:'flip',lvl:'all',newPer:10},updatedAt:0});
 let state=defaultState();
-function adopt(obj){const d=defaultState(); state=Object.assign(d,obj||{}); state.settings=Object.assign(d.settings,(obj&&obj.settings)||{})}
+function adopt(obj){const d=defaultState(); state=Object.assign(d,obj||{}); state.settings=Object.assign(d.settings,(obj&&obj.settings)||{});
+  const s=state.settings; if(s.deck==='mine') s.deck='my-'+(s.group||'all'); delete s.group}
 try{const raw=localStorage.getItem(LS_KEY); if(raw) adopt(JSON.parse(raw))}catch(e){}
 let dbRef=null, saveTimer=null, saving=false, again=false;
 function save(){
@@ -456,8 +565,28 @@ function pictureWords(){
   }
   return [...seen.values()];
 }
-const deckWords=()=>state.settings.deck==='picture'?pictureWords():myWords();
-const codeOf=(w,i)=>w.id.startsWith('w')?'KL'+w.id.slice(1):w.id.startsWith('c')?'KL+'+(i+1):'PX'+String(i+1).padStart(2,'0');
+function groupWords(key){
+  const words=myWords(), g=GROUPS.find(x=>x.key===key); if(!g) return words;
+  const byId=Object.fromEntries(words.map(w=>[w.id,w]));
+  return g.ids.map(id=>byId[id]).filter(Boolean);
+}
+const levelOf=words=>{const ls=[...new Set(words.map(w=>w.level))]; return ls.length===1?ls[0]:'N5·N4'};
+const DECKS=[
+ ...JLPT_SETS.map(s=>({key:'set-'+s.key,shelf:'similar',level:levelOf(s.words),kana:s.kana,en:s.en,tip:s.tip,similar:true,words:()=>s.words})),
+ ...JLPT_LISTS.map(l=>({key:l.key,shelf:l.shelf,level:l.level,kana:l.kana,en:l.en,words:()=>l.words})),
+ {key:'my-all',shelf:'mine',kana:'ぜんぶ',en:'All my words',words:myWords},
+ ...GROUPS.map(g=>({key:'my-'+g.key,shelf:'mine',kana:g.kana,en:g.en,similar:true,words:()=>groupWords(g.key)})),
+ {key:'picture',shelf:'mine',kana:'え',en:'Picture words',words:pictureWords},
+];
+const SHELVES=[
+ {key:'similar',title:'Similar meaning',sub:'Same English word, different Japanese word. Each set shows which one goes with what.'},
+ {key:'verbs',title:'All verbs',sub:'Every N5 and N4 verb, in sets of about 20, in あいうえお order.'},
+ {key:'adj',title:'All adjectives',sub:'Every N5 and N4 い and な adjective.'},
+ {key:'mine',title:'My words',sub:'The words you added yourself.'},
+];
+const deckOf=key=>DECKS.find(d=>d.key===key)||DECKS.find(d=>d.key==='my-all');
+const deckWords=()=>deckOf(state.settings.deck).words();
+const codeOf=(w,i)=>w.level?w.level+String(i+1).padStart(2,'0'):w.id.startsWith('w')?'KL'+w.id.slice(1):w.id.startsWith('c')?'KL+'+(i+1):'PX'+String(i+1).padStart(2,'0');
 const targetsOf=w=>[w.kana,...String(w.kanji||'').split('・'),...(w.alts||[])].filter(Boolean);
 
 // ===================== audio out =====================
@@ -666,17 +795,18 @@ function finishScenario(){
 
 // ===================== flashcards =====================
 const INTERVALS=[0,1,3,7,14,30,60];
-let session=null;
+let session=null, cardsAt='home';
 function srsOf(id){return state.srs[id]||{box:0,due:0,seen:false}}
 function buildSession(all){
   const words=deckWords(), now=Date.now();
   const due=words.filter(w=>{const s=srsOf(w.id);return s.seen&&s.due<=now}).sort((a,b)=>srsOf(a.id).due-srsOf(b.id).due);
   const fresh=words.filter(w=>!srsOf(w.id).seen);
   const q=all?shuffle(words):[...due,...fresh.slice(0,state.settings.newPer)];
-  session={q:q.map(w=>w.id),pos:0,flipped:false,done:0};
+  session={q:q.map(w=>w.id),pos:0,flipped:false,done:0,choice:null};
 }
-function counts(){const w=deckWords(),now=Date.now();let due=0,nw=0,learned=0;
+function deckStats(d){const w=d.words(),now=Date.now();let due=0,nw=0,learned=0;
   w.forEach(x=>{const s=srsOf(x.id); if(!s.seen)nw++; else if(s.due<=now)due++; if(s.box>=3)learned++}); return {due,nw,learned,total:w.length}}
+const counts=()=>deckStats(deckOf(state.settings.deck));
 function intervalLabel(id,g){
   const s=srsOf(id); if(g===0) return 'again soon';
   const box=g===1?Math.max(1,s.box):Math.min(6,s.box+(g===3?2:1));
@@ -689,29 +819,66 @@ function gradeCard(id,g){
   else if(g===1){s.box=Math.max(1,s.box); s.due=now+Math.max(.5,INTERVALS[s.box]/2)*DAY}
   else {s.box=Math.min(6,s.box+(g===3?2:1)); s.due=now+INTERVALS[s.box]*DAY}
   state.srs[id]=s; save();
-  session.pos++; session.flipped=false; session.done++;
+  session.pos++; session.flipped=false; session.done++; session.choice=null;
   drawCard();
 }
-function renderCards(){
+function renderCards(){ cardsAt==='study'?renderStudy():renderDeckHome() }
+
+function deckTile(d){
+  const c=deckStats(d), ws=d.words();
+  return `<button class="dtile" type="button" data-open="${d.key}">
+    <span class="dtop">${d.level?`<span class="lvl">${esc(d.level)}</span>`:''}<span>${c.total} words</span>${c.due?`<span class="pill warn">${c.due} due</span>`:''}</span>
+    <b class="jp">${esc(d.kana)}</b><span class="den">${esc(d.en)}</span>
+    <span class="dprev jp">${esc(ws.slice(0,6).map(w=>w.kana).join('・'))}${ws.length>6?' …':''}</span>
+    <span class="dbar" title="${c.learned} of ${c.total} learned"><i style="width:${c.total?c.learned/c.total*100:0}%"></i></span>
+  </button>`;
+}
+function renderDeckHome(){
+  const v=view(), st=state.settings, last=deckOf(st.deck), lc=deckStats(last), lvl=st.lvl||'all';
+  const show=d=>d.shelf==='mine'||lvl==='all'||(lvl==='N5'?d.level==='N5':d.level!=='N5');
+  v.innerHTML=`<div class="eyebrow">Flashcards</div><h2 class="h2">Pick a deck</h2>
+   <p class="lede">Every deck shows the words inside before you open it. The similar-meaning sets put look-alike words together, so you learn which one to use.</p>
+   <button class="continue" type="button" data-open="${last.key}">
+     <span><span class="eyebrow">Continue</span><b class="jp">${esc(last.kana)}</b><span class="den">${esc(last.en)}${last.level?' · '+esc(last.level):''}</span></span>
+     <span class="row">${lc.due?`<span class="pill warn">${lc.due} due</span>`:''}${lc.nw?`<span class="pill line">${lc.nw} new</span>`:''}<span class="go">Start →</span></span>
+   </button>
+   <div class="row" style="margin-top:18px"><div class="seg" role="group" aria-label="JLPT level">${['all','N5','N4'].map(l=>`<button type="button" data-lvl="${l}" aria-pressed="${lvl===l}">${l==='all'?'All levels':l}</button>`).join('')}</div></div>
+   ${SHELVES.map(sh=>{const ds=DECKS.filter(d=>d.shelf===sh.key&&show(d));
+     return ds.length?`<section class="shelf"><div class="ghead">${esc(sh.title)} · ${ds.length}</div><p class="note">${esc(sh.sub)}</p><div class="dgrid">${ds.map(deckTile).join('')}</div></section>`:''}).join('')}
+   <p class="note" style="margin-top:20px">JLPT levels and meanings: <a href="https://jisho.org" target="_blank" rel="noopener">jisho.org</a> (JMdict, CC BY-SA). Example sentences: <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR). The JLPT has no official word list since 2010; levels follow the widely used Tanos lists.</p>`;
+  v.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openDeck(b.dataset.open));
+  v.querySelectorAll('[data-lvl]').forEach(b=>b.onclick=()=>{st.lvl=b.dataset.lvl; save(); renderDeckHome()});
+}
+function openDeck(key){ state.settings.deck=key; save(); buildSession(); cardsAt='study'; renderStudy(); window.scrollTo(0,0) }
+
+const compareList=d=>`<div class="cmp">${d.words().map(w=>`<div class="cmprow">
+  <div><div class="k jp">${esc(w.kana)}</div>${w.kanji?`<div class="kj jp">${esc(w.kanji)}</div>`:''}</div>
+  <div class="m">${esc(w.en)}${w.ex?`<div class="note jp">${esc(w.ex)}</div>`:''}</div>${playBtn(w.tts||w.kana,'')}</div>`).join('')}</div>`;
+function renderStudy(){
   if(!session) buildSession();
-  const v=view(), st=state.settings;
-  v.innerHTML=`<div class="eyebrow">Flashcards</div><h2 class="h2">Your station boards</h2>
-   <p class="lede">Each card is a station sign. Tap it to flip, then rate how well you knew it. Cards you know come back less often.</p>
+  const v=view(), st=state.settings, d=deckOf(st.deck);
+  v.innerHTML=`<div class="player-head"><button class="btn small" type="button" id="backDecks">← All decks</button>
+     <div><div class="eyebrow">${d.level?esc(d.level)+' · ':''}${esc(d.en)}</div><h2 class="h2 jp">${esc(d.kana)}</h2></div></div>
+   ${d.tip?`<div class="tipline"><b>Rule</b><span>${esc(d.tip)}</span></div>`:''}
+   ${d.similar?`<details class="compare"><summary>See all ${d.words().length} side by side</summary>${compareList(d)}</details>`:''}
    <div class="cardbar">
-     <div class="seg" role="group" aria-label="Deck"><button type="button" data-deck="mine" aria-pressed="${st.deck==='mine'}">My words</button><button type="button" data-deck="picture" aria-pressed="${st.deck==='picture'}">Picture words</button></div>
+     <div class="seg" role="group" aria-label="Mode"><button type="button" data-mode="flip" aria-pressed="${st.mode!=='choose'}">Flip cards</button><button type="button" data-mode="choose" aria-pressed="${st.mode==='choose'}">Choose</button></div>
      <div class="seg" role="group" aria-label="Direction"><button type="button" data-dir="jp" aria-pressed="${st.dir==='jp'}">日本語 → EN</button><button type="button" data-dir="en" aria-pressed="${st.dir==='en'}">EN → 日本語</button></div>
      <span class="spacer"></span><div class="counts" id="counts"></div>
    </div>
    <div class="row" style="margin-top:10px">${settingsToggles(['kanji','romaji'])}</div>
    <div id="cardArea"></div>`;
-  v.querySelectorAll('[data-deck]').forEach(b=>b.onclick=()=>{st.deck=b.dataset.deck; save(); buildSession(); renderCards()});
-  v.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>{st.dir=b.dataset.dir; save(); session.flipped=false; renderCards()});
+  $('#backDecks').onclick=()=>{cardsAt='home'; TTS.stop(); renderDeckHome()};
+  v.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{st.mode=b.dataset.mode; save(); session.flipped=false; session.choice=null; renderStudy()});
+  v.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>{st.dir=b.dataset.dir; save(); session.flipped=false; session.choice=null; renderStudy()});
   bindToggles(v,drawCard);
   drawCard();
 }
+const dupKana=words=>{const n={}; words.forEach(w=>n[w.kana]=(n[w.kana]||0)+1); return k=>n[k]>1};
+const exampleHtml=(w,st)=>w.ex?`<div class="ex"><div class="k jp">${esc(w.ex)}</div>${w.exKana?`<div class="note jp">${esc(w.exKana)}</div>`:''}${st.romaji?`<div class="note"><i>${esc(romaji(w.exKana||w.ex))}</i></div>`:''}<div class="note">${esc(w.exEn||'')}${w.exSrc?` · <a href="https://tatoeba.org/en/sentences/show/${w.exSrc}" target="_blank" rel="noopener">Tatoeba</a>`:''}</div><div>${playBtn(w.exKana||w.ex,'Hear the example')}</div></div>`:'';
 function drawCard(){
   const area=$('#cardArea'); if(!area) return;
-  const c=counts();
+  const c=counts(), d=deckOf(state.settings.deck);
   $('#counts').innerHTML=`<span class="pill warn">${c.due} due</span><span class="pill line">${c.nw} new</span><span class="pill ok">${c.learned}/${c.total} learned</span>`;
   const words=deckWords(), byId=Object.fromEntries(words.map((w,i)=>[w.id,Object.assign({_i:i},w)]));
   session.q=session.q.filter(id=>byId[id]);
@@ -720,43 +887,76 @@ function drawCard(){
     area.innerHTML=`<div class="panel" style="margin-top:18px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center">
       <div class="h2">${session.done?'Round finished':'Nothing due right now'}</div>
       <p class="note">${session.done?`You went through ${session.done} cards. `:''}${c.nw?`${c.nw} new words are still waiting.`:'Every word has been seen.'} ${c.due?`${c.due} are due for review.`:''}</p>
-      <div class="row" style="justify-content:center">${(c.nw||c.due)?'<button class="btn primary" id="more" type="button">Start another round</button>':''}<button class="btn" id="cram" type="button">Review the whole deck</button></div></div>`;
+      <div class="row" style="justify-content:center">${(c.nw||c.due)?'<button class="btn primary" id="more" type="button">Start another round</button>':''}<button class="btn" id="cram" type="button">Review the whole deck</button><button class="btn" id="decks" type="button">Pick another deck</button></div></div>`;
     $('#more')&&($('#more').onclick=()=>{buildSession();drawCard()});
     $('#cram').onclick=()=>{buildSession(true);drawCard()};
+    $('#decks').onclick=()=>{cardsAt='home';renderDeckHome()};
     return;
   }
-  const w=byId[id], st=state.settings, s=srsOf(id), flipped=session.flipped;
-  const prevW=byId[session.q[session.pos-1]], nextW=byId[session.q[session.pos+1]];
-  const front=st.dir==='en'&&!flipped;
+  const w=byId[id], st=state.settings, s=srsOf(id), dup=dupKana(words);
+  const showKj=k=>(st.kanji||dup(k.kana))&&k.kanji;
+  const code=codeOf(w,w._i), prevW=byId[session.q[session.pos-1]], nextW=byId[session.q[session.pos+1]];
+  const choose=st.mode==='choose', flipped=session.flipped, front=st.dir==='en'&&!flipped;
   const say=w.tts||w.kana;
-  area.innerHTML=`<div class="sign" id="sign" role="button" tabindex="0" aria-label="${flipped?'Card back':'Flip card'}">
+  area.innerHTML=`<div class="sign" id="sign" ${choose?'':'role="button" tabindex="0"'} aria-label="${choose?'Question':flipped?'Card back':'Flip card'}">
      <div class="face">
-       <span class="badge stn"><div>${esc(codeOf(w,w._i).slice(0,2))}<b>${esc(codeOf(w,w._i).slice(2))}</b></div></span>
+       <span class="badge stn"><div>${esc(code.slice(0,2))}<b>${esc(code.slice(2))}</b></div></span>
        <span class="box" title="Memory level ${s.box} of 6">${[1,2,3,4,5,6].map(n=>`<i class="${s.box>=n?'on':''}"></i>`).join('')}</span>
-       ${front?`<div class="eyebrow">How do you say</div><div class="bigen">${esc(w.en)}</div>`
-        :`${st.kanji&&w.kanji?`<div class="bigkj">${esc(w.kanji)}</div>`:''}<div class="bigk">${esc(w.kana)}</div>${st.romaji?`<div class="bigr">${esc(romaji(w.kana))}</div>`:''}`}
+       ${st.dir==='en'&&(front||choose)?`<div class="eyebrow">${choose?'Which word means':'How do you say'}</div><div class="bigen">${esc(w.en)}</div>`
+        :`${showKj(w)?`<div class="bigkj">${esc(w.kanji)}</div>`:''}<div class="bigk">${esc(w.kana)}</div>${st.romaji?`<div class="bigr">${esc(romaji(w.kana))}</div>`:''}${w.form?`<div class="note jp">${esc(w.form)}</div>`:''}`}
        ${flipped&&st.dir==='en'?`<div class="note">${esc(w.en)}</div>`:''}
      </div>
      <div class="rail"><span>${prevW?'◀ '+esc(prevW.kana):''}</span><b>${session.pos+1} / ${session.q.length}</b><span>${nextW?esc(st.dir==='en'?'?':nextW.kana)+' ▶':''}</span></div>
-   </div>
-   ${flipped?`<div class="back">
-      ${st.dir==='jp'?`<div class="mean">${esc(w.en)}</div>`:''}
-      <div class="row">${playBtn(say,'Hear it')}${playBtn(say,'Slow',.6)}${w.scene?`<span class="pill">From the ${esc(w.scene.toLowerCase())} picture</span>`:''}</div>
-      ${w.ex?`<div class="ex"><div class="k jp">${esc(w.ex)}</div>${w.exKana?`<div class="note jp">${esc(w.exKana)}</div>`:''}${st.romaji?`<div class="note"><i>${esc(romaji(w.exKana||w.ex))}</i></div>`:''}<div class="note">${esc(w.exEn||'')}</div><div>${playBtn(w.exKana||w.ex,'Hear the example')}</div></div>`:''}
+   </div><div id="below"></div>`;
+  const backHtml=()=>`<div class="back">
+      ${choose&&st.dir==='en'?`<div class="mean jp">${esc(w.kana)}${w.kanji?' · '+esc(w.kanji):''}</div>`:st.dir==='jp'||choose?`<div class="mean">${esc(w.en)}</div>`:''}
+      ${w.form&&st.dir==='en'?`<div class="note jp">${esc(w.form)}</div>`:''}
+      <div class="row">${playBtn(say,'Hear it')}${playBtn(say,'Slow',.6)}${w.scene?`<span class="pill">From the ${esc(w.scene.toLowerCase())} picture</span>`:''}${w.level?`<span class="pill">${esc(w.level)}</span>`:''}</div>
+      ${w.defs?`<div class="note">Dictionary: ${esc(w.defs)}</div>`:''}
+      ${exampleHtml(w,st)}
+      ${d.similar?`<div class="sibs" aria-label="Words in this set">${words.map(x=>`<span class="pill ${x.id===id?'line':''} jp" title="${esc(x.en)}">${esc(x.kana)}${dup(x.kana)&&x.kanji?' '+esc(x.kanji):''}</span>`).join('')}</div>`:''}
       ${w.wrote?`<div class="wrote">You wrote <b class="jp">${esc(w.wrote)}</b>. ${w.guess?'This is my best guess at the word you meant; fix it in Words if it\'s wrong.':esc(w.note||'Corrected spelling.')}</div>`:''}
-      <details><summary class="note" style="cursor:pointer">Say it out loud</summary><div id="cardSay" style="margin-top:8px"></div></details>
-    </div>
-    <div class="grades">${['Again','Hard','Good','Easy'].map((t,g)=>`<button class="g${g}" type="button" data-g="${g}">${t}<small>${intervalLabel(id,g)}</small></button>`).join('')}</div>`
-   :`<div style="text-align:center;margin-top:16px"><button class="btn primary" id="flip" type="button">Show answer</button> <span class="note">or press Space</span></div>`}`;
+      ${choose?'':`<details><summary class="note" style="cursor:pointer">Say it out loud</summary><div id="cardSay" style="margin-top:8px"></div></details>`}
+    </div>`;
+  const below=$('#below');
+  if(choose){
+    if(!session.choice||session.choice.id!==id){
+      const pool=words.filter(x=>x.id!==id&&x.en!==w.en);
+      session.choice={id,opts:shuffle([id,...shuffle(pool).slice(0,d.similar?8:3).map(x=>x.id)]),picked:null};
+    }
+    const ch=session.choice, done=ch.picked!==null;
+    below.innerHTML=`<div class="opts">${ch.opts.map((oid,i)=>{const o=byId[oid];
+      const cls=done?(oid===id?'right':oid===ch.picked?'wrong':''):'';
+      return `<button class="opt ${cls}" type="button" data-pick="${oid}" ${done?'disabled':''}><small>${i+1}</small><span>${st.dir==='en'?`<b class="jp">${esc(o.kana)}</b>${showKj(o)?`<span class="jp note">${esc(o.kanji)}</span>`:''}`:esc(o.en)}</span></button>`}).join('')}</div>
+      ${done?backHtml()+(ch.picked===id?'':`<div style="text-align:center;margin-top:12px"><button class="btn primary" id="nextQ" type="button">Next →</button> <span class="note">or press Enter</span></div>`):''}`;
+    below.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>pickChoice(b.dataset.pick));
+    $('#nextQ')&&($('#nextQ').onclick=()=>gradeCard(id,0));
+    return;
+  }
+  below.innerHTML=flipped?backHtml()+`<div class="grades">${['Again','Hard','Good','Easy'].map((t,g)=>`<button class="g${g}" type="button" data-g="${g}">${t}<small>${intervalLabel(id,g)}</small></button>`).join('')}</div>`
+   :`<div style="text-align:center;margin-top:16px"><button class="btn primary" id="flip" type="button">Show answer</button> <span class="note">or press Space</span></div>`;
   const flip=()=>{ if(!session.flipped){session.flipped=true; drawCard(); TTS.speak(say)} };
   $('#sign').onclick=flip; $('#flip')&&($('#flip').onclick=flip);
   area.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>gradeCard(id,+b.dataset.g));
   if($('#cardSay')) $('#cardSay').appendChild(sayWidget(targetsOf(w)));
 }
+function pickChoice(oid){
+  const ch=session.choice; if(!ch||ch.picked!==null) return;
+  ch.picked=oid; const id=ch.id, w=deckWords().find(x=>x.id===id);
+  drawCard(); TTS.speak(w.tts||w.kana);
+  if(oid===id) setTimeout(()=>{ if(current==='cards'&&cardsAt==='study'&&session.choice===ch) gradeCard(id,2) },1600);
+}
 document.addEventListener('keydown',e=>{
-  if(current!=='cards'||!session||e.target.closest('input,textarea,select')) return;
-  if(e.code==='Space'||e.key==='Enter'){ if(e.target.closest('button,[role=button]')&&e.target.id!=='sign') return; e.preventDefault(); if(!session.flipped&&session.q[session.pos]){session.flipped=true; drawCard(); const w=deckWords().find(x=>x.id===session.q[session.pos]); w&&TTS.speak(w.tts||w.kana)} }
-  else if(session.flipped && '1234'.includes(e.key)){ gradeCard(session.q[session.pos],+e.key-1) }
+  if(current!=='cards'||cardsAt!=='study'||!session||e.target.closest('input,textarea,select')) return;
+  const id=session.q[session.pos]; if(!id) return;
+  if(state.settings.mode==='choose'){
+    const ch=session.choice; if(!ch) return;
+    if(ch.picked===null && /^[1-9]$/.test(e.key) && ch.opts[+e.key-1]){ e.preventDefault(); pickChoice(ch.opts[+e.key-1]) }
+    else if(ch.picked!==null && (e.key==='Enter'||e.code==='Space')){ e.preventDefault(); gradeCard(id,ch.picked===id?2:0) }
+    return;
+  }
+  if(e.code==='Space'||e.key==='Enter'){ if(e.target.closest('button,[role=button]')&&e.target.id!=='sign') return; e.preventDefault(); if(!session.flipped){session.flipped=true; drawCard(); const w=deckWords().find(x=>x.id===id); w&&TTS.speak(w.tts||w.kana)} }
+  else if(session.flipped && '1234'.includes(e.key)){ gradeCard(id,+e.key-1) }
 });
 
 // ===================== label =====================

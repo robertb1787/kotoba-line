@@ -1,5 +1,5 @@
-const CACHE = 'kotoba-line-v2';
-const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/grammar-data.js', 'js/grammar.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+const CACHE = 'kotoba-line-v3';
+const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/vocab-data.js', 'js/grammar-data.js', 'js/grammar.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
