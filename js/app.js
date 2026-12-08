@@ -152,6 +152,41 @@ const WORDS = [
  {id:'w150',kana:'どっち',kanji:'',en:'which one, which way (casual)',ex:'どっちが いいですか。',exEn:'Which one is better?'},
  {id:'w151',kana:'こちら',kanji:'',en:'this way; this person (polite)',ex:'こちらへ どうぞ。',exEn:'This way, please.'},
  {id:'w152',kana:'あちら',kanji:'',en:'that way, over there (polite)',ex:'でぐちは あちらです。',exEn:'The exit is over there.'},
+ {id:'w153',kana:'いしゃ',kanji:'医者',en:'doctor',ex:'むすこは しょうらい いしゃに なりたいと いって います。',exEn:'My son says he wants to be a doctor in the future.'},
+ {id:'w154',kana:'もらった',kanji:'貰った',en:'received, got — もらう',ex:'ともだちに ほんを もらった。',exEn:'I got a book from a friend.',note:'Usually written in kana.'},
+ {id:'w155',kana:'かるくて',kanji:'軽くて',en:'light (not heavy), and… — かるい',ex:'この かばんは かるくて べんりです。',exEn:'This bag is light and handy.'},
+ {id:'w156',kana:'くにの',kanji:'国の',en:'(my) country\'s, of the country',ex:'くにの りょうりを つくりました。',exEn:'I cooked food from my country.'},
+ {id:'w157',kana:'さくぶん',kanji:'作文',en:'essay, composition',ex:'「わたしの くにの のみもの」の さくぶんを かきます。',exEn:'I\'m writing an essay called "Drinks of My Country".'},
+ {id:'w158',kana:'かいて',kanji:'書いて',en:'write (and…) — かく',ex:'さくぶんを かいて、クラスの みんなの まえで よみます。',exEn:'I write an essay and read it in front of the class.'},
+ {id:'w159',kana:'よみます',kanji:'読みます',en:'read — よむ',ex:'クラスの みんなの まえで よみます。',exEn:'I read it in front of everyone in the class.'},
+ {id:'w160',kana:'すきな',kanji:'好きな',en:'favorite; that (I) like',ex:'わたしの すきな のみものは ヨーグルトです。',exEn:'My favorite drink is yogurt.'},
+ {id:'w161',kana:'しおを',kanji:'塩を',en:'salt (as the object)',ex:'わたしの くにでは ヨーグルトに しおを いれて のみます。',exEn:'In my country we drink yogurt with salt in it.'},
+ {id:'w162',kana:'いれる',kanji:'入れる',en:'put in',ex:'コーヒーに さとうを いれる。',exEn:'I put sugar in my coffee.'},
+ {id:'w163',kana:'あつい',kanji:'暑い',en:'hot (weather)',ex:'あつい とき、ヨーグルトを のみます。',exEn:'When it\'s hot, I drink yogurt.',note:'熱い (hot to touch) and 厚い (thick) are also read あつい.'},
+ {id:'w164',kana:'ざんねんです',kanji:'残念です',en:'that\'s too bad; disappointing',ex:'にほんの ヨーグルトは あまいですから、ちょっと ざんねんです。',exEn:'Japanese yogurt is sweet, so it\'s a bit disappointing.',wrote:'ざんれんです',note:'ねん, not れん.'},
+ {id:'w165',kana:'あかい',kanji:'赤い',en:'red',ex:'あかい くるまが すきです。',exEn:'I like red cars.'},
+ {id:'w166',kana:'おそくなったので',kanji:'遅くなったので',en:'because it got late — おそい',ex:'おそく なったので、タクシーで かえりました。',exEn:'It got late, so I went home by taxi.'},
+ {id:'w167',kana:'まわって',kanji:'回って',en:'go around, turn (and…) — まわる',ex:'いろいろな くにを まわって みたいです。',exEn:'I want to travel around many countries.'},
+ {id:'w168',kana:'おくって',kanji:'送って',en:'send (and…) — おくる',ex:'しゃしんを おくって ください。',exEn:'Please send me the photos.'},
+ {id:'w169',kana:'のって',kanji:'乗って',en:'ride, get on (and…) — のる',ex:'バスに のって がっこうへ いきます。',exEn:'I take the bus to school.'},
+ {id:'w170',kana:'はしって',kanji:'走って',en:'run (and…) — はしる',ex:'えきまで はしって いきました。',exEn:'I ran to the station.'},
+ {id:'w171',kana:'どうぶつえん',kanji:'動物園',en:'zoo',ex:'どうぶつえんで パンダを みました。',exEn:'I saw a panda at the zoo.'},
+ {id:'w172',kana:'ながい',kanji:'長い',en:'long',ex:'かのじょは かみが ながいです。',exEn:'She has long hair.'},
+ {id:'w173',kana:'わるく',kanji:'悪く',en:'bad, badly (adverb of わるい)',ex:'てんきが わるく なりました。',exEn:'The weather got bad.'},
+ {id:'w174',kana:'あいます',kanji:'合います',en:'match, suit, go well with — あう',ex:'この ネクタイは どんな スーツにも あいます。',exEn:'This tie goes with any suit.',note:'会います (meet) is also read あいます. 合 is not read こ or ご here.'},
+ {id:'w175',kana:'あるいて',kanji:'歩いて',en:'walk (and…); on foot — あるく',ex:'えきから あるいて きました。',exEn:'I walked from the station.'},
+ {id:'w176',kana:'むすこは',kanji:'息子は',en:'my son (as the topic)',ex:'むすこは しょうがくせいです。',exEn:'My son is in elementary school.'},
+ {id:'w177',kana:'しょうらい',kanji:'将来',en:'the future',ex:'しょうらい なにに なりたいですか。',exEn:'What do you want to be in the future?'},
+ {id:'w178',kana:'なりたいと',kanji:'',en:'(says) that (he) wants to become — なる',ex:'せんせいに なりたいと いって います。',exEn:'He says he wants to become a teacher.'},
+ {id:'w179',kana:'いって',kanji:'言って',en:'say (and…) — いう',ex:'もう いちど いって ください。',exEn:'Please say it once more.',note:'行って (go) is also read いって.'},
+ {id:'w180',kana:'かぎ',kanji:'鍵',en:'key; lock',ex:'でかける まえに かぎを かけます。',exEn:'I lock the door before I go out.',note:'Usually written in kana.'},
+ {id:'w181',kana:'なくしたが',kanji:'無くしたが',en:'lost (something), but — なくす',ex:'かぎを なくしたが、すぐ みつかりました。',exEn:'I lost my key, but found it right away.'},
+ {id:'w182',kana:'しんせつ',kanji:'親切',en:'kind, helpful',ex:'えきの ひとは とても しんせつでした。',exEn:'The station staff were very kind.'},
+];
+
+// Words from each practice exam, newest first.
+const EXAMS = [
+ {key:'2026-12-08',en:'Practice exam · Dec 8',ids:['w18','w153','w154','w155','w156','w157','w158','w159','w160','w161','w162','w163','w164','w144','w165','w166','w167','w168','w169','w170','w171','w172','w173','w174','w175','w176','w177','w178','w179','w180','w181','w182']},
 ];
 
 // Sets to learn together: the word changes with the thing it goes with.
@@ -565,20 +600,25 @@ function pictureWords(){
   }
   return [...seen.values()];
 }
+function wordsById(ids){
+  const byId=Object.fromEntries(myWords().map(w=>[w.id,w]));
+  return ids.map(id=>byId[id]).filter(Boolean);
+}
 function groupWords(key){
-  const words=myWords(), g=GROUPS.find(x=>x.key===key); if(!g) return words;
-  const byId=Object.fromEntries(words.map(w=>[w.id,w]));
-  return g.ids.map(id=>byId[id]).filter(Boolean);
+  const g=GROUPS.find(x=>x.key===key); return g?wordsById(g.ids):myWords();
 }
 const levelOf=words=>{const ls=[...new Set(words.map(w=>w.level))]; return ls.length===1?ls[0]:'N5·N4'};
 const DECKS=[
  ...JLPT_SETS.map(s=>({key:'set-'+s.key,shelf:'similar',level:levelOf(s.words),kana:s.kana,en:s.en,tip:s.tip,similar:true,words:()=>s.words})),
  ...JLPT_LISTS.map(l=>({key:l.key,shelf:l.shelf,level:l.level,kana:l.kana,en:l.en,words:()=>l.words})),
+ ...EXAMS.map((x,i)=>({key:'exam-'+x.key,shelf:'exam',kana:'しけん '+(EXAMS.length-i),en:x.en,words:()=>wordsById(x.ids)})),
+ ...(EXAMS.length>1?[{key:'exam-all',shelf:'exam',kana:'しけん ぜんぶ',en:'All practice exam words',words:()=>wordsById([...new Set(EXAMS.flatMap(x=>x.ids))])}]:[]),
  {key:'my-all',shelf:'mine',kana:'ぜんぶ',en:'All my words',words:myWords},
  ...GROUPS.map(g=>({key:'my-'+g.key,shelf:'mine',kana:g.kana,en:g.en,similar:true,words:()=>groupWords(g.key)})),
  {key:'picture',shelf:'mine',kana:'え',en:'Picture words',words:pictureWords},
 ];
 const SHELVES=[
+ {key:'exam',title:'Practice exams',sub:'Words from each practice exam. Try 漢字 → よみ to drill the kanji like the reading questions.'},
  {key:'similar',title:'Similar meaning',sub:'Same English word, different Japanese word. Each set shows which one goes with what.'},
  {key:'verbs',title:'All verbs',sub:'Every N5 and N4 verb, in sets of about 20, in あいうえお order.'},
  {key:'adj',title:'All adjectives',sub:'Every N5 and N4 い and な adjective.'},
@@ -835,7 +875,7 @@ function deckTile(d){
 }
 function renderDeckHome(){
   const v=view(), st=state.settings, last=deckOf(st.deck), lc=deckStats(last), lvl=st.lvl||'all';
-  const show=d=>d.shelf==='mine'||lvl==='all'||(lvl==='N5'?d.level==='N5':d.level!=='N5');
+  const show=d=>d.shelf==='mine'||d.shelf==='exam'||lvl==='all'||(lvl==='N5'?d.level==='N5':d.level!=='N5');
   v.innerHTML=`<div class="eyebrow">Flashcards</div><h2 class="h2">Pick a deck</h2>
    <p class="lede">Every deck shows the words inside before you open it. The similar-meaning sets put look-alike words together, so you learn which one to use.</p>
    <button class="continue" type="button" data-open="${last.key}">
@@ -863,7 +903,7 @@ function renderStudy(){
    ${d.similar?`<details class="compare"><summary>See all ${d.words().length} side by side</summary>${compareList(d)}</details>`:''}
    <div class="cardbar">
      <div class="seg" role="group" aria-label="Mode"><button type="button" data-mode="flip" aria-pressed="${st.mode!=='choose'}">Flip cards</button><button type="button" data-mode="choose" aria-pressed="${st.mode==='choose'}">Choose</button></div>
-     <div class="seg" role="group" aria-label="Direction"><button type="button" data-dir="jp" aria-pressed="${st.dir==='jp'}">日本語 → EN</button><button type="button" data-dir="en" aria-pressed="${st.dir==='en'}">EN → 日本語</button></div>
+     <div class="seg" role="group" aria-label="Direction"><button type="button" data-dir="jp" aria-pressed="${st.dir==='jp'}">日本語 → EN</button><button type="button" data-dir="en" aria-pressed="${st.dir==='en'}">EN → 日本語</button><button type="button" data-dir="kj" aria-pressed="${st.dir==='kj'}">漢字 → よみ</button></div>
      <span class="spacer"></span><div class="counts" id="counts"></div>
    </div>
    <div class="row" style="margin-top:10px">${settingsToggles(['kanji','romaji'])}</div>
@@ -894,22 +934,25 @@ function drawCard(){
     return;
   }
   const w=byId[id], st=state.settings, s=srsOf(id), dup=dupKana(words);
-  const showKj=k=>(st.kanji||dup(k.kana))&&k.kanji;
+  const kj=st.dir==='kj', showKj=k=>(st.kanji||kj||dup(k.kana))&&k.kanji;
   const code=codeOf(w,w._i), prevW=byId[session.q[session.pos-1]], nextW=byId[session.q[session.pos+1]];
   const choose=st.mode==='choose', flipped=session.flipped, front=st.dir==='en'&&!flipped;
   const say=w.tts||w.kana;
+  const picked=choose&&session.choice&&session.choice.id===id&&session.choice.picked!==null;
+  const kjFront=kj&&w.kanji&&!flipped&&!picked, kjOpts=kj&&w.kanji;
   area.innerHTML=`<div class="sign" id="sign" ${choose?'':'role="button" tabindex="0"'} aria-label="${choose?'Question':flipped?'Card back':'Flip card'}">
      <div class="face">
        <span class="badge stn"><div>${esc(code.slice(0,2))}<b>${esc(code.slice(2))}</b></div></span>
        <span class="box" title="Memory level ${s.box} of 6">${[1,2,3,4,5,6].map(n=>`<i class="${s.box>=n?'on':''}"></i>`).join('')}</span>
        ${st.dir==='en'&&(front||choose)?`<div class="eyebrow">${choose?'Which word means':'How do you say'}</div><div class="bigen">${esc(w.en)}</div>`
+        :kjFront?`<div class="eyebrow">How do you read it, and what does it mean?</div><div class="bigkj">${esc(w.kanji)}</div>`
         :`${showKj(w)?`<div class="bigkj">${esc(w.kanji)}</div>`:''}<div class="bigk">${esc(w.kana)}</div>${st.romaji?`<div class="bigr">${esc(romaji(w.kana))}</div>`:''}${w.form?`<div class="note jp">${esc(w.form)}</div>`:''}`}
        ${flipped&&st.dir==='en'?`<div class="note">${esc(w.en)}</div>`:''}
      </div>
-     <div class="rail"><span>${prevW?'◀ '+esc(prevW.kana):''}</span><b>${session.pos+1} / ${session.q.length}</b><span>${nextW?esc(st.dir==='en'?'?':nextW.kana)+' ▶':''}</span></div>
+     <div class="rail"><span>${prevW?'◀ '+esc(prevW.kana):''}</span><b>${session.pos+1} / ${session.q.length}</b><span>${nextW?esc(st.dir==='jp'?nextW.kana:'?')+' ▶':''}</span></div>
    </div><div id="below"></div>`;
   const backHtml=()=>`<div class="back">
-      ${choose&&st.dir==='en'?`<div class="mean jp">${esc(w.kana)}${w.kanji?' · '+esc(w.kanji):''}</div>`:st.dir==='jp'||choose?`<div class="mean">${esc(w.en)}</div>`:''}
+      ${choose&&st.dir==='en'?`<div class="mean jp">${esc(w.kana)}${w.kanji?' · '+esc(w.kanji):''}</div>`:st.dir!=='en'||choose?`<div class="mean">${esc(w.en)}</div>`:''}
       ${w.form&&st.dir==='en'?`<div class="note jp">${esc(w.form)}</div>`:''}
       <div class="row">${playBtn(say,'Hear it')}${playBtn(say,'Slow',.6)}${w.scene?`<span class="pill">From the ${esc(w.scene.toLowerCase())} picture</span>`:''}${w.level?`<span class="pill">${esc(w.level)}</span>`:''}</div>
       ${w.defs?`<div class="note">Dictionary: ${esc(w.defs)}</div>`:''}
@@ -921,13 +964,13 @@ function drawCard(){
   const below=$('#below');
   if(choose){
     if(!session.choice||session.choice.id!==id){
-      const pool=words.filter(x=>x.id!==id&&x.en!==w.en);
+      const pool=words.filter(x=>x.id!==id&&x.en!==w.en&&x.kana!==w.kana);
       session.choice={id,opts:shuffle([id,...shuffle(pool).slice(0,d.similar?8:3).map(x=>x.id)]),picked:null};
     }
     const ch=session.choice, done=ch.picked!==null;
     below.innerHTML=`<div class="opts">${ch.opts.map((oid,i)=>{const o=byId[oid];
       const cls=done?(oid===id?'right':oid===ch.picked?'wrong':''):'';
-      return `<button class="opt ${cls}" type="button" data-pick="${oid}" ${done?'disabled':''}><small>${i+1}</small><span>${st.dir==='en'?`<b class="jp">${esc(o.kana)}</b>${showKj(o)?`<span class="jp note">${esc(o.kanji)}</span>`:''}`:esc(o.en)}</span></button>`}).join('')}</div>
+      return `<button class="opt ${cls}" type="button" data-pick="${oid}" ${done?'disabled':''}><small>${i+1}</small><span>${kjOpts?`<b class="jp">${esc(o.kana)}</b>`:st.dir==='en'?`<b class="jp">${esc(o.kana)}</b>${showKj(o)?`<span class="jp note">${esc(o.kanji)}</span>`:''}`:esc(o.en)}</span></button>`}).join('')}</div>
       ${done?backHtml()+(ch.picked===id?'':`<div style="text-align:center;margin-top:12px"><button class="btn primary" id="nextQ" type="button">Next →</button> <span class="note">or press Enter</span></div>`):''}`;
     below.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>pickChoice(b.dataset.pick));
     $('#nextQ')&&($('#nextQ').onclick=()=>gradeCard(id,0));
