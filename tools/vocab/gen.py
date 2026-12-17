@@ -41,6 +41,9 @@ def fur2kana(f):
 def defs(ds): return '; '.join(ds[:3])
 
 from tanos import tanos_level
+from groups import PATTERNS
+
+def with_note(form, note): return ' · '.join(x for x in (form, note) if x) or None
 # Kana-only Tanos rows checked by hand against the Tanos gloss (e.g. はく "to put on items below your waist").
 KANA_ROW_OK = {'履く', '被る', 'する', '付ける', 'あげる', 'くれる', 'もらう', '点ける'}
 # Tanos lists these under kanji spellings (有る/在る, 居る) that the matcher skips for kana-only cards.
@@ -61,7 +64,7 @@ for g in rep['groups']:
         ex = w['sents'][pick] if len(w['sents']) > pick else None
         if not ex: problems.append('NO EXAMPLE %s %s hits=%s' % (g['key'], key, w['hits']))
         d = dict(id='s-%s-%s' % (g['key'], key), kana=w['kana'], kanji=w['kanji'], en=w['use'], level='N%d' % lv,
-                 defs=defs(w['defs']), form=form_of(w['kana'], w['kanji'], w['pos']))
+                 defs=defs(w['defs']), form=with_note(form_of(w['kana'], w['kanji'], w['pos']), PATTERNS.get(key)))
         if ex: d.update(ex=ex['ja'], exKana=fur2kana(ex['fur']), exEn=ex['en'], exSrc=ex['id'])
         words.append({k: v for k, v in d.items() if v})
     sets.append(dict(key=g['key'], kana=g['kana'], en=g['en'], tip=g.get('tip') or '', words=words))
@@ -73,7 +76,7 @@ for lv in (5, 4):
         ws = []
         for w in L.get('%d-%s' % (lv, kind), []):
             ws.append({k: v for k, v in dict(id='j-%s-%s' % (w['kanji'] or w['kana'], w['kana']), kana=w['kana'], kanji=w['kanji'], en=w['en'],
-                       level='N%d' % lv, defs=defs(w['defs']), form=form_of(w['kana'], w['kanji'], w['pos'])).items() if v})
+                       level='N%d' % lv, defs=defs(w['defs']), form=with_note(form_of(w['kana'], w['kanji'], w['pos']), w.get('note'))).items() if v})
         uniq = {}
         for w in ws: uniq.setdefault(w['id'], w)
         ws = sorted(uniq.values(), key=lambda w: w['kana'])

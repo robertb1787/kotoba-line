@@ -43,6 +43,20 @@ def entry_for(expr, reading):
 
 # Tanos rows JMdict tags as na-adjective that are really nouns, or (同じ) take no な before a noun.
 NOT_ADJ = {'大人', '黄色', 'そう', '本当', '寝坊', '失礼', '反対', '楽しみ', 'ソフト', '同じ', '大抵'}
+# Tanos explains these in Japanese; cards need English on the question side and the Japanese on the answer side.
+EN_FIX = {
+ 'いたす': ('do (very humble)', 'humble of する'),
+ 'いらっしゃる': ('go, come, be (honorific)', 'honorific of 行く・来る・いる'),
+ 'おっしゃる': ('say (honorific)', 'honorific of 言う'),
+ 'おる': ('be, exist (very humble)', 'humble of いる'),
+ 'さしあげる': ('give (humble)', 'humble of あげる'),
+ 'たずねる': ('ask, inquire', 'same as 質問する'),
+ 'なさる': ('do (honorific)', 'honorific of する'),
+ 'まいる': ('go, come (humble)', 'humble of 行く・来る'),
+ 'みえる': ('be visible; come (polite)', 'polite 来る'),
+ 'めしあがる': ('eat, drink (honorific)', 'honorific of 食べる・飲む'),
+ 'もうす': ('say, be called (humble)', 'humble of 言う'),
+}
 VERB = re.compile(r'Godan verb|Ichidan verb|Kuru verb|Suru verb - (irregular|special)')
 def tanos_rows(lv):
     for row in csv.DictReader(open(os.path.join(HERE, 'tanos', 'jam_n%d.csv' % lv), encoding='utf-8')):
@@ -74,7 +88,8 @@ def build():
                 jw = e['japanese'][0].get('word') or ''
                 base = kanji[:-2] if kind == 'verb' and reading.endswith('する') and kanji.endswith('する') else kanji
                 if jw and KANA.sub('', jw) == KANA.sub('', base) and jw != base: kanji = jw + kanji[len(base):]
-            out.setdefault((lv, kind), []).append(dict(kanji=kanji, kana=reading, en=meaning, defs=e['senses'][0]['english_definitions'][:3],
+            en, note = EN_FIX.get(reading, (meaning, None))
+            out.setdefault((lv, kind), []).append(dict(kanji=kanji, kana=reading, en=en, note=note, defs=e['senses'][0]['english_definitions'][:3],
                                                      pos=e['senses'][0]['parts_of_speech'] if not reading.endswith('する') or kind != 'verb' or VERB.search(p0) else ['Suru verb']))
     json.dump(cache2, open(C2, 'w', encoding='utf-8'), ensure_ascii=False)
     return out
