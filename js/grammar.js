@@ -116,9 +116,11 @@ function finishPoint(g){
 }
 
 // ---------- conjugation ----------
-const VFORMS=[['masu','〜ます','polite present'],['masen','〜ません','polite negative'],['mashita','〜ました','polite past'],['masendeshita','〜ませんでした','polite past negative'],
-  ['te','て form','and… / please'],['ta','た form','casual past'],['nai','ない form','casual negative'],['nakatta','なかった form','casual past negative'],['tai','〜たい','want to']];
-const AFORMS=[['neg','negative','isn\'t (polite)'],['past','past','was (polite)'],['pastneg','past negative','wasn\'t (polite)'],['te','て form','…and'],['adv','adverb','〜く / 〜に'],['cpast','casual past','かった / だった']];
+// [id, form name, what it means, ending]: the ending gives the answer away, so it is shown only after answering.
+const VFORMS=[['masu','polite present','I do','〜ます'],['masen','polite negative','I don\'t','〜ません'],['mashita','polite past','I did','〜ました'],['masendeshita','polite negative past','I didn\'t','〜ませんでした'],
+  ['te','て-form','and… / please','〜て / 〜で'],['ta','casual past','did','〜た / 〜だ'],['nai','casual negative','don\'t','〜ない'],['nakatta','casual negative past','didn\'t','〜なかった'],['tai','want to','I want to do','〜たい']];
+const AFORMS=[['neg','negative','isn\'t (polite)','〜くないです / 〜じゃないです'],['past','past','was (polite)','〜かったです / 〜でした'],['pastneg','negative past','wasn\'t (polite)','〜くなかったです / 〜じゃなかったです'],
+  ['te','て-form','…and','〜くて / 〜で'],['adv','adverb','-ly','〜く / 〜に'],['cpast','casual past','was','〜かった / 〜だった']];
 const I_ROW={う:'い',く:'き',ぐ:'ぎ',す:'し',つ:'ち',ぬ:'に',ぶ:'び',む:'み',る:'り'};
 const A_ROW={う:'わ',く:'か',ぐ:'が',す:'さ',つ:'た',ぬ:'な',ぶ:'ば',む:'ま',る:'ら'};
 const TE_END={う:'って',つ:'って',る:'って',む:'んで',ぶ:'んで',ぬ:'んで',く:'いて',ぐ:'いで',す:'して'};
@@ -165,7 +167,7 @@ function drawDrill(){
   $('#gBody').innerHTML=`<div class="row" style="margin-top:14px"><div class="seg" role="group" aria-label="Word type">
       <button type="button" data-dk="v" aria-pressed="${kind==='v'}">Verbs</button><button type="button" data-dk="a" aria-pressed="${kind==='a'}">Adjectives</button></div>
       <span class="spacer"></span><span class="note" id="dScore"></span></div>
-    <div class="fchips" role="group" aria-label="Forms to practise">${FORMS.map(([id,j,e])=>`<button type="button" class="fchip" data-f="${id}" aria-pressed="${on.has(id)}"><b class="jp">${esc(j)}</b><small>${esc(e)}</small></button>`).join('')}</div>
+    <div class="fchips" role="group" aria-label="Forms to practise">${FORMS.map(([id,name,meaning])=>`<button type="button" class="fchip" data-f="${id}" aria-pressed="${on.has(id)}"><b>${esc(name)}</b><small>${esc(meaning)}</small></button>`).join('')}</div>
     <div id="dCard"></div>`;
   $('#gBody').querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{gram.dkind=b.dataset.dk; Speech.stop(); drawDrill()});
   $('#gBody').querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{
@@ -193,7 +195,7 @@ function nextDrill(){
   }
   $('#dCard').innerHTML=`<div class="turn"><div class="eyebrow">Make this form</div>
     <div class="drill"><div><div class="dword jp">${esc(w[0])}</div><div class="note">${esc(w[2])}${w[1]?` · <span class="jp">${esc(w[1])}</span>`:''}</div></div>
-      <div class="dform"><b class="jp">${esc(fm[1])}</b><small>${esc(fm[2])}</small></div></div>
+      <div class="dform"><b>${esc(fm[1])}</b><small>${esc(fm[2])}</small></div></div>
     <div id="dSay"></div>
     <div class="row"><span class="spacer"></span><button class="btn small" type="button" id="dShow">Show answer</button></div>
     <div id="dFb"></div></div>`;
@@ -203,7 +205,7 @@ function nextDrill(){
     $('#dShow').hidden=true;
     $('#dFb').innerHTML=`<div class="row"><span class="pill ${ok?'ok':'bad'}">${ok?'Correct · せいかい':'Answer'}</span><b class="jp dans">${esc(ans)}</b>${playBtn(ans,'')}
       <span class="spacer"></span><button class="btn primary" type="button" id="dNext">Next →</button></div>
-      <div class="note">${esc(drillHint(w,f))}</div>`;
+      <div class="note"><span class="jp">${esc(fm[3])}</span> · ${esc(drillHint(w,f))}</div>`;
     $('#dNext').onclick=nextDrill;
     if(ok) TTS.speak(ans);
   };
