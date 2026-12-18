@@ -182,6 +182,7 @@ const WORDS = [
  {id:'w180',kana:'かぎ',kanji:'鍵',en:'key; lock',ex:'でかける まえに かぎを かけます。',exEn:'I lock the door before I go out.',note:'Usually written in kana.'},
  {id:'w181',kana:'なくしたが',kanji:'無くしたが',en:'lost (something), but',form:'dictionary: なくす · past: なくした + が',ex:'かぎを なくしたが、すぐ みつかりました。',exEn:'I lost my key, but found it right away.'},
  {id:'w182',kana:'しんせつ',kanji:'親切',en:'kind, helpful',ex:'えきの ひとは とても しんせつでした。',exEn:'The station staff were very kind.'},
+ {id:'w183',kana:'めしあがれ',kanji:'召し上がれ',en:'Enjoy your meal; dig in (said by the cook)',form:'dictionary: めしあがる · command: めしあがれ',ex:'いただきます。 ― どうぞ、めしあがれ。',exEn:'Let\'s eat. — Go ahead, enjoy.',note:'The reply to いただきます. Polite: めしあがって ください.'},
 ];
 
 // Words from each practice exam, newest first.
@@ -198,7 +199,7 @@ const GROUPS = [
  {key:'week',kana:'ようび',en:'Days of the week',ids:['w68','w93','w94','w91','w95','w96','w92']},
  {key:'season',kana:'きせつ',en:'Seasons',ids:['w107','w108','w109','w110']},
  {key:'time',kana:'いつ',en:'Time words',ids:['w122','w137','w118','w129','w127','w128','w40','w71']},
- {key:'greet',kana:'あいさつ',en:'Greetings',ids:['w120','w121','w119','w141']},
+ {key:'greet',kana:'あいさつ',en:'Greetings',ids:['w120','w121','w119','w141','w183']},
 ];
 
 // line: [who, kanji text, kana text, English, alt answers?]
