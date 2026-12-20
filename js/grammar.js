@@ -13,7 +13,7 @@ const lessonName=l=>l==='Phrases'?'Useful phrases':'Lesson '+l.slice(1);
 function renderGrammar(){
   const v=view();
   v.innerHTML=`<div class="eyebrow">Grammar · ぶんぽう</div><h2 class="h2">From your lessons</h2>
-   <p class="lede">The grammar from your class notes, Lessons 1–11. Read the rule, listen to the examples, then do the quick practice. Conjugate drills verb and adjective forms: say or type the answer.</p>
+   <p class="lede">The grammar from your class notes, Lessons 1–12. Read the rule, listen to the examples, then do the quick practice. Conjugate drills verb and adjective forms: say or type the answer.</p>
    <div class="row" style="margin-top:14px"><div class="seg" role="group" aria-label="Grammar mode">
      <button type="button" data-gv="list" aria-pressed="${gram.view==='list'}">Grammar points</button><button type="button" data-gv="drill" aria-pressed="${gram.view==='drill'}">Conjugate</button></div></div>
    <div id="gBody"></div>`;
@@ -118,9 +118,9 @@ function finishPoint(g){
 // ---------- conjugation ----------
 // [id, form name, what it means, ending]: the ending gives the answer away, so it is shown only after answering.
 const VFORMS=[['masu','polite present','I do','〜ます'],['masen','polite negative','I don\'t','〜ません'],['mashita','polite past','I did','〜ました'],['masendeshita','polite negative past','I didn\'t','〜ませんでした'],
-  ['te','て-form','and… / please','〜て / 〜で'],['ta','casual past','did','〜た / 〜だ'],['nai','casual negative','don\'t','〜ない'],['nakatta','casual negative past','didn\'t','〜なかった'],['tai','want to','I want to do','〜たい']];
+  ['te','て-form','and… / please','〜て / 〜で'],['ta','casual past','did','〜た / 〜だ'],['nai','casual negative','don\'t','〜ない'],['nakatta','casual negative past','didn\'t','〜なかった'],['tai','want to','I want to do','〜たい'],['must','must do','I have to','〜なければ いけません / 〜なきゃ'],['node','because (soft)','because I do','dictionary form + ので']];
 const AFORMS=[['neg','negative','isn\'t (polite)','〜くないです / 〜じゃないです'],['past','past','was (polite)','〜かったです / 〜でした'],['pastneg','negative past','wasn\'t (polite)','〜くなかったです / 〜じゃなかったです'],
-  ['te','て-form','…and','〜くて / 〜で'],['adv','adverb','-ly','〜く / 〜に'],['cpast','casual past','was','〜かった / 〜だった']];
+  ['te','て-form','…and','〜くて / 〜で'],['adv','adverb','-ly','〜く / 〜に'],['cpast','casual past','was','〜かった / 〜だった'],['node','because (soft)','because it is','〜いので / 〜なので']];
 const I_ROW={う:'い',く:'き',ぐ:'ぎ',す:'し',つ:'ち',ぬ:'に',ぶ:'び',む:'み',る:'り'};
 const A_ROW={う:'わ',く:'か',ぐ:'が',す:'さ',つ:'た',ぬ:'な',ぶ:'ば',む:'ま',る:'ら'};
 const TE_END={う:'って',つ:'って',る:'って',む:'んで',ぶ:'んで',ぬ:'んで',く:'いて',ぐ:'いで',す:'して'};
@@ -138,21 +138,22 @@ function verbForms(k,type){
     const b=k.slice(0,-1), e=k.slice(-1);
     stem=b+I_ROW[e]; te=(k==='いく'||k==='行く')?b+'って':b+TE_END[e]; nai=k==='ある'?'ない':b+A_ROW[e]+'ない';
   }
-  return {masu:stem+'ます',masen:stem+'ません',mashita:stem+'ました',masendeshita:stem+'ませんでした',te,ta:toTa(te),nai,nakatta:nai.slice(0,-1)+'かった',tai:stem+'たい'};
+  return {masu:stem+'ます',masen:stem+'ません',mashita:stem+'ました',masendeshita:stem+'ませんでした',te,ta:toTa(te),nai,nakatta:nai.slice(0,-1)+'かった',tai:stem+'たい',must:nai.slice(0,-1)+'ければいけません',node:k+'ので'};
 }
 function adjForms(k,type,ii){
-  if(type==='na') return {neg:[k+'じゃないです',k+'ではないです',k+'じゃありません'],past:[k+'でした'],pastneg:[k+'じゃなかったです',k+'ではなかったです',k+'じゃありませんでした'],te:[k+'で'],adv:[k+'に'],cpast:[k+'だった']};
+  if(type==='na') return {neg:[k+'じゃないです',k+'ではないです',k+'じゃありません'],past:[k+'でした'],pastneg:[k+'じゃなかったです',k+'ではなかったです',k+'じゃありませんでした'],te:[k+'で'],adv:[k+'に'],cpast:[k+'だった'],node:[k+'なので']};
   const b=ii?k.slice(0,-2)+'よ':k.slice(0,-1);
-  return {neg:[b+'くないです',b+'くありません'],past:[b+'かったです'],pastneg:[b+'くなかったです',b+'くありませんでした'],te:[b+'くて'],adv:[b+'く'],cpast:[b+'かった']};
+  return {neg:[b+'くないです',b+'くありません'],past:[b+'かったです'],pastneg:[b+'くなかったです',b+'くありませんでした'],te:[b+'くて'],adv:[b+'く'],cpast:[b+'かった'],node:[k+'ので']};
 }
 function drillHint(w,f){
   const k=w[0], e=k.slice(-1);
+  if(f==='node') return w[3]==='na'?'な-adjective: add な, not だ':w[3]==='i'?'い-adjective: keep the い':'the verb does not change';
   if(w[3]==='u'){
     if(k==='いく'&&(f==='te'||f==='ta')) return 'いく is the exception: いって / いった';
     if(k==='ある'&&(f==='nai'||f==='nakatta')) return 'ある is the exception: ない';
     if(f==='te') return `u-verb: ${e} → ${TE_END[e]}`;
     if(f==='ta') return `u-verb: ${e} → ${toTa(TE_END[e])}`;
-    if(f==='nai'||f==='nakatta') return `u-verb: ${e} → ${A_ROW[e]}ない`;
+    if(f==='nai'||f==='nakatta'||f==='must') return `u-verb: ${e} → ${A_ROW[e]}ない`;
     return `u-verb: ${e} → ${I_ROW[e]}ます`;
   }
   if(w[3]==='ru') return 'ru-verb: drop る';
@@ -182,12 +183,13 @@ function updDrillScore(){ const d=gstate().drill; const el=$('#dScore'); if(el) 
 function nextDrill(){
   Speech.stop();
   const gs=gstate(), kind=gram.dkind, list=kind==='v'?DRILL_VERBS:DRILL_ADJS, forms=gs[kind==='v'?'vforms':'aforms'];
-  const pick=a=>a[Math.floor(Math.random()*a.length)], odd=new Set(['ある|tai','すき|adv','きらい|adv','にがて|adv']);
+  const pick=a=>a[Math.floor(Math.random()*a.length)], odd=new Set(['ある|tai','ある|must','すき|adv','きらい|adv','にがて|adv']);
   let w=pick(list), f=pick(forms);
   while(odd.has(w[0]+'|'+f)) w=pick(list);
   const fm=(kind==='v'?VFORMS:AFORMS).find(x=>x[0]===f);
   let ans, targets;
-  if(kind==='v'){ ans=verbForms(w[0],w[3])[f]; targets=[ans]; if(w[1]) targets.push(verbForms(w[1],w[3])[f]) }
+  if(kind==='v'){ ans=verbForms(w[0],w[3])[f]; targets=[ans]; if(w[1]) targets.push(verbForms(w[1],w[3])[f]);
+    if(f==='must') targets=targets.flatMap(t=>[t,t.replace('ければ','きゃ')]).flatMap(t=>[t,t.replace(/ません$/,'ない')]) }
   else {
     const a=adjForms(w[0],w[3],w[4]); ans=a[f][0]; targets=[...a[f]];
     if(w[1]) targets.push(...adjForms(w[1],w[3],false)[f]);

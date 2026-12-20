@@ -1,4 +1,4 @@
-// Grammar points from the lesson notes (Genki I, lessons 1–11).
+// Grammar points from the lesson notes (Genki I, lessons 1–12).
 // q items: {f: sentence with __ blank, o: options, a: index of the right option} or {s: chunks in the right order}.
 const GRAMMAR = [
  {id:"g01",l:"L1",t:"N1 は N2 です",en:"X is Y",p:"[topic] は [noun] です",
@@ -249,6 +249,16 @@ const GRAMMAR = [
   n:"Introduces something by its name. Casual form of という.",
   ex:[["TXっていう かいしゃで はたらいています。","I work at a company called TX."],["むらさきっていう スナックに よく いきます。","I often go to a bar called Murasaki."]],
   q:[{f:"ポデロン__ たべものを しっていますか。",o:["っていう","っている","っていった"],a:0,en:"Do you know a food called podelon?"}]},
+ {id:"g62",l:"L12",t:"[short form] ので",en:"Because / so (softer than から)",p:"[short form] ので、[result] · な-adjective / noun ＋ なので",
+  n:"Why: ので gives a reason like から, but it sounds softer and more polite. It presents the reason as a plain fact, not as your own argument, so it is the natural choice for excuses, apologies and requests (to a teacher, at work). から sounds more personal and direct. How: put the short form before ので (いたい, いった, いかない). な-adjectives and nouns take な: ひまなので, にちようびなので. In very polite speech you can also say ますので / ですので.",
+  w:"Not だので: しずかなので, がくせいなので.",
+  ex:[["あたまが いたいので、きょうは やすみます。","I have a headache, so I'll take today off."],["しゅうでんに のりおくれたので、タクシーで かえりました。","I missed the last train, so I went home by taxi."],["あしたは ようじが あるので、パーティーに いけません。","I have something to do tomorrow, so I can't go to the party."],["にちようびなので、みせが こんで います。","It's Sunday, so the shops are crowded."],["ここは しずかなので、よく べんきょうします。","It's quiet here, so I often study here."]],
+  q:[{f:"あたまが いたい__、きょうは やすみます。",o:["ので","なので","だので"],a:0,en:"I have a headache, so I'll take today off."},{f:"あしたは にちようび__、ゆっくり ねます。",o:["なので","ので","だので"],a:0,en:"Tomorrow is Sunday, so I'll sleep in."},{s:["かぜを ひいたので、","きょうは","やすみます。"],en:"I caught a cold, so I'm taking today off."}]},
+ {id:"g63",l:"L12",t:"〜なければ いけません / 〜なきゃ",en:"Must do / have to",p:"[ない form] − い ＋ ければ いけません · casual: − い ＋ きゃ (いけない)",
+  n:"Why: it is a double negative, \"if I don't do it, it's no good\", which means you have to. How: take the ない form, drop the い, add ければ いけません: たべない → たべなければ, いかない → いかなければ, しない → しなければ, こない → こなければ. Had to: なければ いけませんでした. なきゃ is the spoken short form of なければ, used with friends: たべなきゃ いけない. The いけない is often left off: もう いかなきゃ! (I've got to go!)",
+  w:"Drop only the final い: たべなければ, not たべないければ. Don't mix it up with ては いけません (must NOT).",
+  ex:[["あしたは はやおき しなければ いけません。","I have to get up early tomorrow."],["まいにち くすりを のまなければ いけません。","I have to take medicine every day."],["きのうは おそくまで はたらかなければ いけませんでした。","Yesterday I had to work until late."],["しゅうでんに のらなきゃ いけない。","I have to catch the last train."],["もう かえらなきゃ。","I've got to go home now."]],
+  q:[{f:"あしたは はやく おき__ いけません。",o:["なければ","ないければ","なけば"],a:0,en:"I have to get up early tomorrow."},{f:"しゅくだいを し__ いけない。 (casual)",o:["なきゃ","ないきゃ","ては"],a:0,en:"I have to do my homework."},{s:["まいにち","くすりを","のまなければ","いけません。"],en:"I have to take medicine every day."}]},
  {id:"g60",l:"Phrases",t:"At a restaurant or shop",en:"Useful set phrases",p:"いらっしゃいませ · なんめいさまですか · おねがいします",
   n:"Phrases you'll hear and say. To refuse a bag or chopsticks: だいじょうぶです / けっこうです. To accept: おねがいします.",
   ex:[["いらっしゃいませ。なんめいさまですか。 — ３にんです。","Welcome. How many? — Three."],["えいごの メニュー ありますか。","Do you have an English menu?"],["いじょうで よろしいですか。","Will that be all?"],["おまたせいたしました。","Sorry for the wait."],["ふくろ いりますか。 — だいじょうぶです。","Need a bag? — No, I'm fine."],["ごちそうさまでした。","Thank you for the meal."]],
