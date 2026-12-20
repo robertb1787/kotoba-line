@@ -183,11 +183,27 @@ const WORDS = [
  {id:'w181',kana:'なくしたが',kanji:'無くしたが',en:'lost (something), but',form:'dictionary: なくす · past: なくした + が',ex:'かぎを なくしたが、すぐ みつかりました。',exEn:'I lost my key, but found it right away.'},
  {id:'w182',kana:'しんせつ',kanji:'親切',en:'kind, helpful',ex:'えきの ひとは とても しんせつでした。',exEn:'The station staff were very kind.'},
  {id:'w183',kana:'めしあがれ',kanji:'召し上がれ',en:'Enjoy your meal; dig in (said by the cook)',form:'dictionary: めしあがる · command: めしあがれ',ex:'いただきます。 ― どうぞ、めしあがれ。',exEn:'Let\'s eat. — Go ahead, enjoy.',note:'The reply to いただきます. Polite: めしあがって ください.'},
+ {id:'w184',kana:'せいせき',kanji:'成績',en:'grades, results (school, tests)',ex:'テストの せいせきが よく なりました。',exEn:'My test results got better.'},
+ {id:'w185',kana:'でんきだい',kanji:'電気代',en:'electricity bill',ex:'ふゆは でんきだいが たかいです。',exEn:'The electricity bill is high in winter.',note:'〜だい (代) is the charge for something: ガスだい, すいどうだい.'},
+ {id:'w186',kana:'ふつかよい',kanji:'二日酔い',en:'hangover',ex:'きのう のみすぎて、きょうは ふつかよいです。',exEn:'I drank too much yesterday, so I have a hangover today.',note:'Literally "two-day drunk": ふつか (2 days) + よい (drunk).'},
+ {id:'w187',kana:'せいじ',kanji:'政治',en:'politics',ex:'ともだちと せいじの はなしは あまり しません。',exEn:'I don\'t talk about politics much with friends.',note:'A politician is せいじか (政治家).'},
+ {id:'w188',kana:'かぜを ひいた',kanji:'風邪を引いた',en:'caught a cold',form:'dictionary: かぜを ひく · past: かぜを ひいた',ex:'かぜを ひいたので、きょうは やすみます。',exEn:'I caught a cold, so I\'m taking today off.',note:'To catch a cold is かぜを ひく (引く). The cold itself is card かぜ.'},
+ {id:'w189',kana:'する つもり',kanji:'',en:'plan to do, intend to do',form:'dictionary form + つもりです · negative: しない つもりです',ex:'らいねん にほんで しごとを する つもりです。',exEn:'I plan to work in Japan next year.',note:'つもりでした = I meant to (but didn\'t).'},
+ {id:'w190',kana:'ごろごろ',kanji:'',en:'lazing around (at home); rumbling (thunder, stomach)',form:'ごろごろ する = laze around',ex:'しゅうまつは うちで ごろごろ しました。',exEn:'I lazed around at home on the weekend.'},
+ {id:'w191',kana:'ようじ',kanji:'用事',en:'errand, something to do (a reason to go out or leave)',ex:'きょうは ようじが あるので、さきに かえります。',exEn:'I have something to do today, so I\'ll head home first.',note:'Also a polite way to turn down plans: ちょっと ようじが あって….'},
+ {id:'w192',kana:'かしゅ',kanji:'歌手',en:'singer',ex:'すきな かしゅの コンサートに いきました。',exEn:'I went to my favorite singer\'s concert.',note:'歌 (song, read か here) + 手 (〜しゅ, a person who does it), like うんてんしゅ (運転手, driver).'},
+ {id:'w193',kana:'しゅうでん',kanji:'終電',en:'last train (of the night)',ex:'しゅうでんに まにあいませんでした。',exEn:'I didn\'t make the last train.',note:'終 (end) + 電 (でんしゃ, train). The first train is しはつ (始発).'},
+ {id:'w194',kana:'のりおくれる',kanji:'乗り遅れる',en:'miss (a train, bus, plane)',form:'ます-form: のりおくれます · て-form: のりおくれて · past: のりおくれた',ex:'しゅうでんに のりおくれて、タクシーで かえりました。',exEn:'I missed the last train and went home by taxi.',note:'The thing you miss takes に: でんしゃに のりおくれる. のる (ride) + おくれる (be late).'},
 ];
 
 // Words from each practice exam, newest first.
 const EXAMS = [
  {key:'2026-12-08',en:'Practice exam · Dec 8',ids:['w18','w153','w154','w155','w156','w157','w158','w159','w160','w161','w162','w163','w164','w144','w165','w166','w167','w168','w169','w170','w171','w172','w173','w174','w175','w176','w177','w178','w179','w180','w181','w182']},
+];
+
+// Words added on each day, newest first.
+const ADDED_BY_DAY = [
+ {key:'2026-12-19',kana:'12がつ 19にち',en:'Added on Dec 19',ids:['w184','w185','w186','w187','w188','w189','w190','w191','w192','w193','w194','w177']},
 ];
 
 // Sets to learn together: the word changes with the thing it goes with.
@@ -614,12 +630,14 @@ const DECKS=[
  ...JLPT_LISTS.map(l=>({key:l.key,shelf:l.shelf,level:l.level,kana:l.kana,en:l.en,words:()=>l.words})),
  ...EXAMS.map((x,i)=>({key:'exam-'+x.key,shelf:'exam',kana:'しけん '+(EXAMS.length-i),en:x.en,words:()=>wordsById(x.ids)})),
  ...(EXAMS.length>1?[{key:'exam-all',shelf:'exam',kana:'しけん ぜんぶ',en:'All practice exam words',words:()=>wordsById([...new Set(EXAMS.flatMap(x=>x.ids))])}]:[]),
+ ...ADDED_BY_DAY.map(d=>({key:'added-'+d.key,shelf:'added',kana:d.kana,en:d.en,words:()=>wordsById(d.ids)})),
  {key:'my-all',shelf:'mine',kana:'ぜんぶ',en:'All my words',words:myWords},
  ...GROUPS.map(g=>({key:'my-'+g.key,shelf:'mine',kana:g.kana,en:g.en,similar:true,words:()=>groupWords(g.key)})),
  {key:'picture',shelf:'mine',kana:'え',en:'Picture words',words:pictureWords},
 ];
 const SHELVES=[
  {key:'exam',title:'Practice exams',sub:'Words from each practice exam. Try 漢字 → よみ to drill the kanji like the reading questions.'},
+ {key:'added',title:'Added by day',sub:'The words you added on each day.'},
  {key:'similar',title:'Similar meaning',sub:'Same English word, different Japanese word. Each set shows which one goes with what.'},
  {key:'verbs',title:'All verbs',sub:'Every N5 and N4 verb, in sets of about 20, in あいうえお order.'},
  {key:'adj',title:'All adjectives',sub:'Every N5 and N4 い and な adjective.'},
@@ -876,7 +894,7 @@ function deckTile(d){
 }
 function renderDeckHome(){
   const v=view(), st=state.settings, last=deckOf(st.deck), lc=deckStats(last), lvl=st.lvl||'all';
-  const show=d=>d.shelf==='mine'||d.shelf==='exam'||lvl==='all'||(lvl==='N5'?d.level==='N5':d.level!=='N5');
+  const show=d=>d.shelf==='mine'||d.shelf==='exam'||d.shelf==='added'||lvl==='all'||(lvl==='N5'?d.level==='N5':d.level!=='N5');
   v.innerHTML=`<div class="eyebrow">Flashcards</div><h2 class="h2">Pick a deck</h2>
    <p class="lede">Every deck shows the words inside before you open it. The similar-meaning sets put look-alike words together, so you learn which one to use.</p>
    <button class="continue" type="button" data-open="${last.key}">
