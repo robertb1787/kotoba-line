@@ -196,6 +196,19 @@ const WORDS = [
  {id:'w194',kana:'のりおくれる',kanji:'乗り遅れる',en:'miss (a train, bus, plane)',form:'ます-form: のりおくれます · て-form: のりおくれて · past: のりおくれた',ex:'しゅうでんに のりおくれて、タクシーで かえりました。',exEn:'I missed the last train and went home by taxi.',note:'The thing you miss takes に: でんしゃに のりおくれる. のる (ride) + おくれる (be late).'},
  {id:'w195',kana:'はやおき',kanji:'早起き',en:'getting up early; an early riser',form:'はやおき する = get up early',ex:'あしたは はやおき しなければ いけません。',exEn:'I have to get up early tomorrow.',note:'早 (early) + 起き (from おきる, get up). Oversleeping is ねぼう.'},
  {id:'w196',kana:'きょうかしょ',kanji:'教科書',en:'textbook',ex:'きょうかしょの ３０ページを みて ください。',exEn:'Please look at page 30 of the textbook.',note:'教 (teach) + 科 (subject) + 書 (book).'},
+ {id:'w197',kana:'せんしゅう',kanji:'先週',en:'last week',ex:'せんしゅう きょうとに いきました。',exEn:'I went to Kyoto last week.',note:'先 = last, 今 = this, 来 = next: せんしゅう · こんしゅう · らいしゅう.'},
+ {id:'w198',kana:'こんしゅう',kanji:'今週',en:'this week',ex:'こんしゅうは しごとが いそがしいです。',exEn:'Work is busy this week.'},
+ {id:'w199',kana:'らいしゅう',kanji:'来週',en:'next week',ex:'らいしゅう テストが あります。',exEn:'I have a test next week.',note:'These time words take no に: らいしゅう いきます.'},
+ {id:'w200',kana:'せんげつ',kanji:'先月',en:'last month',ex:'せんげつ あたらしい アパートに ひっこしました。',exEn:'I moved to a new apartment last month.'},
+ {id:'w201',kana:'らいげつ',kanji:'来月',en:'next month',ex:'らいげつ りょこうする つもりです。',exEn:'I plan to travel next month.',note:'月 is げつ here, not がつ: らいげつ, せんげつ, こんげつ.'},
+ {id:'w202',kana:'きょねん',kanji:'去年',en:'last year',ex:'きょねん にほんに きました。',exEn:'I came to Japan last year.',note:'Years break the pattern: きょねん · ことし · らいねん.'},
+ {id:'w203',kana:'ことし',kanji:'今年',en:'this year',ex:'ことしの ふゆは さむいですね。',exEn:'This winter is cold, isn\'t it?',note:'Not こんねん.'},
+ {id:'w204',kana:'らいねん',kanji:'来年',en:'next year',ex:'らいねん N4を うけます。',exEn:'I\'ll take the N4 next year.'},
+ {id:'w205',kana:'しあい',kanji:'試合',en:'match, game (sports)',ex:'らいしゅうの にちようびに サッカーの しあいが あります。',exEn:'There\'s a soccer match next Sunday.',note:'You win a match with に かつ and lose with に まける: しあいに かちました.'},
+ {id:'w206',kana:'びょうき',kanji:'病気',en:'illness; sick',ex:'びょうきなので、きょうは がっこうを やすみます。',exEn:'I\'m sick, so I\'m staying home from school today.',note:'A noun, so: びょうきです, びょうきなので, びょうきに なる (get sick). For a cold, say かぜを ひく.'},
+ {id:'w207',kana:'せんたく',kanji:'洗濯',en:'laundry, washing clothes',form:'せんたく する = do the laundry',ex:'しゅうまつに せんたくを します。',exEn:'I do the laundry on the weekend.',note:'A washing machine is せんたくき (洗濯機).'},
+ {id:'w208',kana:'アルバイトを やめる',kanji:'アルバイトを辞める',en:'quit a part-time job',form:'ます-form: やめます · て-form: やめて · past: やめた',ex:'らいげつ アルバイトを やめる つもりです。',exEn:'I plan to quit my part-time job next month.',note:'辞める (やめる) = quit a job or school. 止める, also read やめる, = stop doing something. People often shorten アルバイト to バイト.'},
+ {id:'w209',kana:'たのしい',kanji:'楽しい',en:'fun, enjoyable',form:'past: たのしかった · negative: たのしくない',ex:'しゅうまつの りょこうは とても たのしかったです。',exEn:'The weekend trip was a lot of fun.',note:'For an activity or time you enjoy. For a funny or interesting thing, use おもしろい.'},
 ];
 
 // Words from each practice exam, newest first.
@@ -205,7 +218,7 @@ const EXAMS = [
 
 // Words added on each day, newest first.
 const ADDED_BY_DAY = [
- {key:'2026-12-20',kana:'12がつ 20にち',en:'Added on Dec 20',ids:['w195','w196']},
+ {key:'2026-12-20',kana:'12がつ 20にち',en:'Added on Dec 20',ids:['w195','w196','w197','w198','w199','w200','w201','w202','w203','w204','w205','w206','w207','w208','w209']},
  {key:'2026-12-19',kana:'12がつ 19にち',en:'Added on Dec 19',ids:['w184','w185','w186','w187','w188','w189','w190','w191','w192','w193','w194','w177']},
 ];
 
@@ -217,6 +230,7 @@ const GROUPS = [
  {key:'temp',kana:'あつい・さむい',en:'Hot & cold',ids:['w104','w103','w105','w106','w102']},
  {key:'week',kana:'ようび',en:'Days of the week',ids:['w68','w93','w94','w91','w95','w96','w92']},
  {key:'season',kana:'きせつ',en:'Seasons',ids:['w107','w108','w109','w110']},
+ {key:'when',kana:'せん・こん・らい',en:'Last / this / next',ids:['w197','w198','w199','w200','w71','w201','w202','w203','w204']},
  {key:'time',kana:'いつ',en:'Time words',ids:['w122','w137','w118','w129','w127','w128','w40','w71']},
  {key:'greet',kana:'あいさつ',en:'Greetings',ids:['w120','w121','w119','w141','w183']},
 ];
