@@ -194,6 +194,8 @@ const WORDS = [
  {id:'w192',kana:'かしゅ',kanji:'歌手',en:'singer',ex:'すきな かしゅの コンサートに いきました。',exEn:'I went to my favorite singer\'s concert.',note:'歌 (song, read か here) + 手 (〜しゅ, a person who does it), like うんてんしゅ (運転手, driver).'},
  {id:'w193',kana:'しゅうでん',kanji:'終電',en:'last train (of the night)',ex:'しゅうでんに まにあいませんでした。',exEn:'I didn\'t make the last train.',note:'終 (end) + 電 (でんしゃ, train). The first train is しはつ (始発).'},
  {id:'w194',kana:'のりおくれる',kanji:'乗り遅れる',en:'miss (a train, bus, plane)',form:'ます-form: のりおくれます · て-form: のりおくれて · past: のりおくれた',ex:'しゅうでんに のりおくれて、タクシーで かえりました。',exEn:'I missed the last train and went home by taxi.',note:'The thing you miss takes に: でんしゃに のりおくれる. のる (ride) + おくれる (be late).'},
+ {id:'w195',kana:'はやおき',kanji:'早起き',en:'getting up early; an early riser',form:'はやおき する = get up early',ex:'あしたは はやおき しなければ いけません。',exEn:'I have to get up early tomorrow.',note:'早 (early) + 起き (from おきる, get up). Oversleeping is ねぼう.'},
+ {id:'w196',kana:'きょうかしょ',kanji:'教科書',en:'textbook',ex:'きょうかしょの ３０ページを みて ください。',exEn:'Please look at page 30 of the textbook.',note:'教 (teach) + 科 (subject) + 書 (book).'},
 ];
 
 // Words from each practice exam, newest first.
@@ -203,6 +205,7 @@ const EXAMS = [
 
 // Words added on each day, newest first.
 const ADDED_BY_DAY = [
+ {key:'2026-12-20',kana:'12がつ 20にち',en:'Added on Dec 20',ids:['w195','w196']},
  {key:'2026-12-19',kana:'12がつ 19にち',en:'Added on Dec 19',ids:['w184','w185','w186','w187','w188','w189','w190','w191','w192','w193','w194','w177']},
 ];
 
